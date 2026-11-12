@@ -48,12 +48,14 @@ Three docs are recommended from the start, so a finding, a change or a choice ha
 | UIUX | a visual interface with prototype pages beside it |
 | GLOSSARY | terms of its own or two words for one thing |
 | INSTALL | more than one install line |
-| CONTRIBUTING | a public project open to contributions |
+| CONTRIBUTING | a public project open to contributions, or checks every change must pass |
 | SECURITY | a way to report a vulnerability |
 | RUNBOOK | a service someone keeps running |
 | CLI | required with a command line a person or a program calls |
 
-- **Why:** [053: A project with a command line must have CLI.md](../specs/decisions/053-a-project-with-a-command-line-must-have-cli-md.md)
+- **Why:**
+  - [053: A project with a command line must have CLI.md](../specs/decisions/053-a-project-with-a-command-line-must-have-cli-md.md)
+  - [061: A handbook goes to CONTRIBUTING.md, and a rule a check holds stays in the check](../specs/decisions/061-a-handbook-goes-to-contributing-and-a-checked-rule-stays-in-its-check.md)
 
 **Stories:**
 

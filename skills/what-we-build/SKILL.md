@@ -85,7 +85,7 @@ The other docs join when the project needs them:
 | `specs/UIUX.md` | a visual interface with `prototype/*.html` beside it | [UIUX](references/UIUX.md) |
 | `GLOSSARY.md` | terms of its own or two words for one thing | [GLOSSARY](references/GLOSSARY.md) |
 | `INSTALL.md` | more than one install line | [INSTALL](references/INSTALL.md) |
-| `CONTRIBUTING.md` | a public project open to contributions | [CONTRIBUTING](references/CONTRIBUTING.md) |
+| `CONTRIBUTING.md` | a public project open to contributions, or checks every change must pass | [CONTRIBUTING](references/CONTRIBUTING.md) |
 | `SECURITY.md` | a way to report a vulnerability | [SECURITY](references/SECURITY.md) |
 | `RUNBOOK.md` | a service someone keeps running | [RUNBOOK](references/RUNBOOK.md) |
 | `CLI.md` | required with a command line a person or a program calls | [CLI](references/CLI.md) |
@@ -159,6 +159,8 @@ To find the owner, run the placement test: ask these questions in order. The fir
 |---|---|
 | Is it a stance that steers the whole project, not only how it is built? | `PHILOSOPHY.md` |
 | Is it a commitment the whole design must meet? | `DESIGNS.md` |
+| Does a test, a hook or a linter hold it? | the check itself |
+| Is it how to set up, run the checks or send a change? | `CONTRIBUTING.md` |
 | Is it a rule for how the work is done here? | `AGENTS.md` |
 | Is it an effect the project must have, with a test or a number? | `GOALS.md` |
 | Is it a command, its output or an exit code? | `CLI.md` |

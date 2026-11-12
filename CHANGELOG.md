@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Keeping the docs
+
+- `AGENTS.md` sends its handbook to `CONTRIBUTING.md` and links to it.
+  - Before: every rule of how the work is done went into `AGENTS.md`, and one project's grew to 355 lines that every window loaded.
+  - After: `CONTRIBUTING.md` holds how to run the checks and write a commit, and `AGENTS.md` keeps what an agent must know before it acts.
+- A rule that a test, a hook or a linter already holds lives in that check and not in a doc.
+- `CONTRIBUTING.md` joins a project once every change must pass checks, and not only when the project is open to contributions.
+
 ## 0.9.1 — 2026-11-11
 
 ### Writing a doc

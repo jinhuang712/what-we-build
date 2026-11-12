@@ -91,6 +91,7 @@ Before any doc is written, you and the agent agree which docs the project gets a
 - **Why:**
   - [032: AGENTS.md keeps a copy of the rules that the host loads](../specs/decisions/032-agents-md-keeps-a-copy-the-host-loads.md)
   - [051: AGENTS.md starts with every work rule](../specs/decisions/051-agents-md-starts-with-every-work-rule.md)
+  - [061: A handbook goes to CONTRIBUTING.md, and a rule a check holds stays in the check](../specs/decisions/061-a-handbook-goes-to-contributing-and-a-checked-rule-stays-in-its-check.md)
 
 **Stories:**
 

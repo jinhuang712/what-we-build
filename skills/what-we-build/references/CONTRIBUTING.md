@@ -1,6 +1,6 @@
 # CONTRIBUTING.md
 
-CONTRIBUTING.md tells outside contributors how to help. GitHub links it from issues and pull requests.
+CONTRIBUTING.md tells whoever changes the project how to make a change, a person from outside or an agent. GitHub links it from issues and pull requests, and `AGENTS.md` links it as the handbook.
 
 ## What is it
 
@@ -12,6 +12,8 @@ CONTRIBUTING.md tells outside contributors how to help. GitHub links it from iss
 - [YES]   link to the docs a contributor reads before a change, such as DESIGNS.
 - [NO]    how to install it for use, which INSTALL holds.
 - [NO]    a link to INSTALL, since README links to it.
+- [NO]    a link to `AGENTS.md`, since `AGENTS.md` links here.
+- [NO]    a rule an agent must know before it acts, which `AGENTS.md` holds.
 
 ## You have it when
 
