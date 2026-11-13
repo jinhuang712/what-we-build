@@ -14,6 +14,7 @@ Point anything a [NO] line rules out to its home, or push back when it has none.
 - [NO]    a new capability, which FEATURES holds.
 - [NO]    a question or a maybe nobody agreed to, which TODO holds.
 - [NO]    when it comes or how far along it is, which ROADMAP holds.
+- [NO]    the steps to do the work, which the session that does it decides from the code then.
 - [NO]    a priority, since its place in ROADMAP is its order.
 - [NO]    a done issue, since git keeps it and ROADMAP keeps a line of it.
 - [NO]    the ID of a deleted issue given to a new one.
@@ -40,7 +41,7 @@ Point anything a [NO] line rules out to its home, or push back when it has none.
 | `branch` | the branch or worktree of the work |
 | `evidence` | links to files in `plan/evidence/` such as logs or screenshots |
 | `touches` | links to the features and guidelines it touches |
-| `next` | the next step |
+| `next` | what the work waits on, such as a decision of the user |
 
 Use the fields an issue needs, and leave out the rest.
 

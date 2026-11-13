@@ -87,6 +87,7 @@ Each kind of doc has a guide. The agent reads SKILL.md and every guide in full i
   - [048: Each checkpoint picks the goals it runs from GOALS](../specs/decisions/048-each-checkpoint-picks-the-goals-it-runs.md)
   - [050: ROADMAP keeps each checkpoint's goal results](../specs/decisions/050-roadmap-keeps-each-checkpoints-goal-results.md)
   - [058: A decision needs a fork that more than one part rests on, and each start pass reports the doc set's bytes](../specs/decisions/058-a-decision-reaches-beyond-one-part-and-a-pass-reports-bytes.md)
+  - [063: The docs say what the work is, and the session that does it decides how](../specs/decisions/063-the-docs-say-what-the-work-is-and-the-session-that-does-it-decides-how.md)
 
 **Stories:**
 

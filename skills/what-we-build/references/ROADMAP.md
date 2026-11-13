@@ -24,6 +24,7 @@ Point anything a [NO] line rules out to its home, or push back when it has none.
 - [YES]   a group headed *Do not hold the release* for goals that are checked but do not block it.
 - [NO]    feature behavior, which FEATURES holds.
 - [NO]    what an issue is and why, which ISSUES holds.
+- [NO]    the steps to build a task, which the session that does it decides from the code then.
 - [NO]    open questions, which TODO holds.
 - [NO]    their answers once decided, which `specs/decisions/` holds.
 - [NO]    release notes, which CHANGELOG holds.

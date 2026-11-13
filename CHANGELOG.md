@@ -12,10 +12,14 @@
 - `ISSUES.md` holds the agreed work that adds no capability, such as a fix, a refactor or a chore, and ROADMAP puts each issue in a checkpoint.
   - Before: issues and tasks waited in `TODO.md` beside open questions, in no order.
   - After: `TODO.md` keeps only discussions and ideas, and a done issue leaves `ISSUES.md` with one line in ROADMAP.
+- The docs say what each piece of work is and why, and leave the steps to build it to the session that does it.
+  - Before: issues and roadmap tasks carried steps written ahead of the work, which went stale as the code moved.
+  - After: an issue's `next` names what the work waits on, and the session that takes it decides how from the code.
 
 ### This repo's docs
 
 - The one issue in `TODO.md` moves to the new `ISSUES.md`, and CP2.9 delivers it.
+- That issue's idea of a hook moves to `TODO.md`, since an issue names no steps.
 
 ## 0.9.1 — 2026-11-11
 
