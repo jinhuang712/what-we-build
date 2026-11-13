@@ -15,18 +15,19 @@ Once the docs are written, they stay true while the work goes on in later window
 In every window the agent works from the docs and writes back into them at once. The skill starts only when you type `/what-we-build`, so these rules live in the project's `AGENTS.md` and the agent reads them whenever its window is new.
 
 - **Its window is new or was compacted:** it reads SKILL.md and every guide in full if the skill is installed, then each doc in the read order.
-- **It needs to know where things stand:** it scans `TODO.md`, `ROADMAP.md` and `GOALS.md`.
+- **It needs to know where things stand:** it scans these: `ROADMAP.md` · `ISSUES.md` · `TODO.md` · `GOALS.md`.
 - **It is about to change something:** it reads the doc that owns it first.
 - **It works on a doc:** it reads and writes the doc itself and never hands it to a subagent.
 - **It reads a doc:** in full, and never a script or a search in its place.
 - **The work needs the code:** it may hand the code to a subagent.
 - **It makes a choice the DECISIONS guide counts as one:** it writes the decision at once.
-- **Something cannot be done now:** it adds it to `TODO.md` at once.
+- **Work that adds no capability is agreed:** it writes the issue in `ISSUES.md` and puts it in a checkpoint at once.
+- **A question stays open:** it adds it to `TODO.md` at once.
 - **It changes a fact or a rule:** it searches the docs for what that now contradicts.
 - **You say something a doc contradicts:** it says so before it acts.
 - **It finds a contradiction:** it tells you and picks no side.
 - **A change is done:** it updates `CHANGELOG.md` and the feature's status in the same change.
-- **A todo is done:** it deletes it in the same change.
+- **A todo or an issue is done:** it deletes it in the same change.
 - **The work at hand is done and nothing is next:** it goes through `TODO.md` with you.
 - **It changes something:** it checks what it touched against the rules.
 - **A change lands:** before it reports, it fixes what the change left behind in the docs and `TODO.md`.
@@ -39,6 +40,7 @@ In every window the agent works from the docs and writes back into them at once.
 - **Why:**
   - [030: The main window reads and writes the docs](../specs/decisions/030-the-main-window-reads-and-writes-the-docs.md)
   - [052: A contradiction goes to the user](../specs/decisions/052-a-contradiction-goes-to-the-user.md)
+  - [062: Agreed work that adds no capability lives in ISSUES.md](../specs/decisions/062-agreed-work-that-adds-no-capability-lives-in-issues-md.md)
 
 **Stories:**
 

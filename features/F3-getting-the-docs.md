@@ -36,10 +36,11 @@ Most projects start with seven core docs, and each answers one question. The age
 
 ## F3.2: Docs that join later
 
-Three docs are recommended from the start, so a finding, a change or a choice has a home at once. The others join only when their condition holds in the project. CLI is required once its condition holds, so a script can rely on the commands.
+Four docs are recommended from the start, so a piece of work, a question, a change or a choice has a home at once. The others join only when their condition holds in the project. CLI is required once its condition holds, so a script can rely on the commands.
 
 | Doc | Joins when |
 |---|---|
+| ISSUES | recommended from the start |
 | TODO | recommended from the start |
 | CHANGELOG | recommended from the start |
 | `specs/decisions/` | recommended from the start |
@@ -56,6 +57,7 @@ Three docs are recommended from the start, so a finding, a change or a choice ha
 - **Why:**
   - [053: A project with a command line must have CLI.md](../specs/decisions/053-a-project-with-a-command-line-must-have-cli-md.md)
   - [061: A handbook goes to CONTRIBUTING.md, and a rule a check holds stays in the check](../specs/decisions/061-a-handbook-goes-to-contributing-and-a-checked-rule-stays-in-its-check.md)
+  - [062: Agreed work that adds no capability lives in ISSUES.md](../specs/decisions/062-agreed-work-that-adds-no-capability-lives-in-issues-md.md)
 
 **Stories:**
 
@@ -101,8 +103,8 @@ You choose where the docs live, and each doc keeps its name wherever it sits. Yo
 ├── features/                 one file per group past ten features and sub-features
 ├── specs/                    how each part works
 │   └── decisions/            the choices and the ways not taken
-└── plan/                     GOALS, ROADMAP and TODO
-    └── evidence/             the files that TODO items point to
+└── plan/                     GOALS, ROADMAP, ISSUES and TODO
+    └── evidence/             the files that issues and TODO items point to
 ```
 
 - **Why:** [020: The reasons sit at the root, and the plan sits in plan/](../specs/decisions/020-reasons-at-the-root-plans-in-plan.md)

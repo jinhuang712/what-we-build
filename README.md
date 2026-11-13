@@ -49,6 +49,7 @@ reading-notes/
 └── plan/
     ├── GOALS.md      what is checked
     ├── ROADMAP.md    how far along it is
+    ├── ISSUES.md     what else must be done
     └── TODO.md       what is still open
 ```
 
@@ -72,6 +73,7 @@ This repo's docs were written with the skill, so each one is an example of its o
 | [ROADMAP](ROADMAP.md) | When, and how far along? |
 | [Architecture](specs/ARCHITECTURE.md) | How do the parts fit together? |
 | [Decisions](specs/decisions/) | Why this and not the other ways? |
+| [ISSUES](ISSUES.md) | What else must be done? |
 | [TODO](TODO.md) | What is open? |
 | [CHANGELOG](CHANGELOG.md) | What changed? |
 | [INSTALL](INSTALL.md) | How do I install, update or remove it? |

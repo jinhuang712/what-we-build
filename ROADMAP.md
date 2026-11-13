@@ -90,6 +90,7 @@ The docs carry the work of the new project across windows.
 - [F1.7: Resume](features/F1-writing-the-docs-with-you.md#f17-resume)
 - [F2.1: Keep the context while you work](features/F2-keeping-the-context.md#f21-keep-the-context-while-you-work)
 - [F2.2: A wiki when others build on it](features/F2-keeping-the-context.md#f22-a-wiki-when-others-build-on-it)
+- [I1: A compacted window goes on without the reread](ISSUES.md#i1-a-compacted-window-goes-on-without-the-reread)
 
 **Exit criteria:**
 

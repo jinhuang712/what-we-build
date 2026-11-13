@@ -9,6 +9,13 @@
   - After: `CONTRIBUTING.md` holds how to run the checks and write a commit, and `AGENTS.md` keeps what an agent must know before it acts.
 - A rule that a test, a hook or a linter already holds lives in that check and not in a doc.
 - `CONTRIBUTING.md` joins a project once every change must pass checks, and not only when the project is open to contributions.
+- `ISSUES.md` holds the agreed work that adds no capability, such as a fix, a refactor or a chore, and ROADMAP puts each issue in a checkpoint.
+  - Before: issues and tasks waited in `TODO.md` beside open questions, in no order.
+  - After: `TODO.md` keeps only discussions and ideas, and a done issue leaves `ISSUES.md` with one line in ROADMAP.
+
+### This repo's docs
+
+- The one issue in `TODO.md` moves to the new `ISSUES.md`, and CP2.9 delivers it.
 
 ## 0.9.1 — 2026-11-11
 

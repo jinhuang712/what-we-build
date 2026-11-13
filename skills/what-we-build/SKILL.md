@@ -77,6 +77,7 @@ The other docs join when the project needs them:
 
 | Doc | Add when | Guide |
 |---|---|---|
+| `ISSUES.md` | recommended from the start | [ISSUES](references/ISSUES.md) |
 | `TODO.md` | recommended from the start | [TODO](references/TODO.md) |
 | `CHANGELOG.md` | recommended from the start | [CHANGELOG](references/CHANGELOG.md) |
 | `specs/decisions/` | recommended from the start | [DECISIONS](references/DECISIONS.md) |
@@ -97,8 +98,8 @@ Where the docs live is the user's choice, and a doc keeps its name wherever it s
 | The root | the reasons and the contract |
 | `features/` | one file per group past ten features and sub-features |
 | `specs/` | how each part works with `specs/decisions/` under it |
-| `plan/` | `GOALS.md` · `ROADMAP.md` · `TODO.md` |
-| `plan/evidence/` | the files that TODO items point to |
+| `plan/` | `GOALS.md` · `ROADMAP.md` · `ISSUES.md` · `TODO.md` |
+| `plan/evidence/` | the files that issues and TODO items point to |
 
 ## Writing a doc
 
@@ -144,6 +145,7 @@ Every item another doc may point to carries an ID in the format below. Each guid
 | `GOALS.md` | goal with a letter for its kind | `O1` · `M1` · `B1` · `C1` · `T1` · `R1` |
 | `FEATURES.md` | group · feature · sub-feature | `F1` · `F1.1` · `F1.1.1` |
 | `ROADMAP.md` | checkpoint · sub-checkpoint | `CP1` · `CP1.1` |
+| `ISSUES.md` | issue | `I1` |
 | `specs/decisions/` | decision in the file name | `019` |
 
 - [YES]   give every item its ID in a doc that this table lists.
@@ -163,6 +165,7 @@ To find the owner, run the placement test: ask these questions in order. The fir
 | Is it how to set up, run the checks or send a change? | `CONTRIBUTING.md` |
 | Is it a rule for how the work is done here? | `AGENTS.md` |
 | Is it an effect the project must have, with a test or a number? | `GOALS.md` |
+| Is it agreed work that adds no capability, such as a fix or a refactor? | `ISSUES.md` |
 | Is it a command, its output or an exit code? | `CLI.md` |
 | Can the user see it or do it? | `FEATURES.md` for what happens · `specs/UIUX.md` for how it looks |
 | Is it a feature the project will not build? | `FEATURES.md` → *Not planned* |
@@ -187,7 +190,7 @@ These rules go in the project's `AGENTS.md`, so they reach a window that never l
 
 - [YES]   follow these rules strictly unless the user rejects one.
 - [YES]   read every doc you work on in full.
-- [YES]   scan `TODO.md`, `ROADMAP.md` and `GOALS.md` to see where things stand.
+- [YES]   scan these to see where things stand: `ROADMAP.md` · `ISSUES.md` · `TODO.md` · `GOALS.md`.
 - [NO]    give a doc to a subagent to read or write.
 - [NO]    a script or a search in place of reading a doc in full.
 - [NO]    check the goals for a small change.
@@ -214,16 +217,20 @@ What just happened?
 │   ├── FEATURES ········· what it does
 │   ├── ROADMAP ·········· when it comes
 │   └── GOALS ············ the effect it must have
+├── Other work was agreed
+│   ├── ISSUES ··········· what it is and why
+│   └── ROADMAP ·········· when it comes
 ├── A change was done
 │   ├── CHANGELOG ········ what shipped
 │   ├── FEATURES ········· its status
 │   ├── ROADMAP ·········· its progress
+│   ├── ISSUES ··········· without the issue it did
 │   ├── specs/ ··········· how the part works now
 │   ├── ARCHITECTURE ····· how the parts fit now
 │   ├── CLI ·············· how it is called now
 │   └── README, INSTALL ·· how it is used now
 ├── A decision was made ····· decisions/
-├── Something stayed open ··· TODO
+├── A question stayed open ·· TODO
 ├── A todo was done ········· delete it from TODO
 ├── A number moved ·········· GOALS
 ├── A commitment changed ···· DESIGNS

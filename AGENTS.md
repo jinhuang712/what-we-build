@@ -12,11 +12,12 @@ Read these in full when the window is new or was compacted:
 4. [FEATURES.md](FEATURES.md) and each group file in [features/](features/): what the skill does.
 5. [ROADMAP.md](ROADMAP.md): where the work stands.
 6. [GOALS.md](GOALS.md): what is checked and its last result.
-7. [TODO.md](TODO.md): what is open.
+7. [ISSUES.md](ISSUES.md): the agreed work that adds no capability.
+8. [TODO.md](TODO.md): what nobody has agreed to do yet.
 
 ## Layout
 
-- The core docs sit at the root with TODO, CHANGELOG and INSTALL.
+- The core docs sit at the root with ISSUES, TODO, CHANGELOG and INSTALL.
 - [features/](features/) holds one file per feature group.
 - `specs/` holds ARCHITECTURE and `decisions/`.
 - The skill lives in `skills/what-we-build/`, with a guide per doc in [references/](skills/what-we-build/references/).
@@ -26,7 +27,7 @@ Read these in full when the window is new or was compacted:
 
 - [YES]   follow these rules strictly unless the user rejects one.
 - [YES]   read each doc you work on in the main window, in full.
-- [YES]   track where the project stands by scanning [TODO.md](TODO.md), [ROADMAP.md](ROADMAP.md) and [GOALS.md](GOALS.md).
+- [YES]   track where the project stands by scanning these: [ROADMAP.md](ROADMAP.md) · [ISSUES.md](ISSUES.md) · [TODO.md](TODO.md) · [GOALS.md](GOALS.md).
 - [NO]    hand a doc to a subagent to read or write.
 - [NO]    a script or a search in place of reading a doc in full.
 - [NO]    a goal check for a small change.
@@ -53,16 +54,20 @@ What just happened?
 │   ├── FEATURES ········· what it does
 │   ├── ROADMAP ·········· when it comes
 │   └── GOALS ············ the effect it must have
+├── Other work was agreed
+│   ├── ISSUES ··········· what it is and why
+│   └── ROADMAP ·········· when it comes
 ├── A change was done
 │   ├── CHANGELOG ········ what shipped
 │   ├── FEATURES ········· its status
 │   ├── ROADMAP ·········· its progress
+│   ├── ISSUES ··········· without the issue it did
 │   ├── specs/ ··········· how the part works now
 │   ├── ARCHITECTURE ····· how the parts fit now
 │   ├── CLI ·············· how it is called now
 │   └── README, INSTALL ·· how it is used now
 ├── A decision was made ····· decisions/
-├── Something stayed open ··· TODO
+├── A question stayed open ·· TODO
 ├── A todo was done ········· delete it from TODO
 ├── A number moved ·········· GOALS
 ├── A commitment changed ···· DESIGNS

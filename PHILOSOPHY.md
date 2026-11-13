@@ -111,11 +111,11 @@ The result is what the project is. The process is why it is this way, and where 
 | Half | Docs |
 |---|---|
 | Result | Proposal · Philosophy · Designs · Features · Specs · README |
-| Process | Decisions · TODO · Changelog · Goals · Roadmap |
+| Process | Decisions · TODO · Changelog · Goals · Roadmap · Issues |
 
 ```
 looking back               now        looking forward, the plan
-decisions · changelog ◀──  TODO  ──▶  goals · roadmap
+decisions · changelog ◀──  TODO  ──▶  goals · roadmap · issues
 ```
 
 The two halves cannot be separated cleanly, and they should not be. A decision is the output of a discussion, and it is also the trace of that discussion. Keeping one keeps the other. The static half and the dynamic half together are the context.
