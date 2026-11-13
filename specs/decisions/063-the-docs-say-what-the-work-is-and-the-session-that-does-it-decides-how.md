@@ -11,6 +11,7 @@ On a diagram tool, the issues and the roadmap's tasks carried steps written ahea
 - ROADMAP lists every piece of work, so a session that reads it knows what comes next.
 - FEATURES and ISSUES say what each piece is and why, and never the steps to build it.
 - The session that does a piece reads the code then and decides how.
+- A spec describes a part as it is built, and never a part before it is built.
 - An issue's `next` names what the work waits on, such as a decision of the user.
 - A choice between ways that each hold up is still the user's, and it becomes a decision.
 
@@ -20,6 +21,7 @@ This carries the skill's own stance into a project's plan: a rule says what the 
 
 - The steps written into an issue or a task when it is agreed: they go stale as the code moves, and the docs grow into a log.
 - A plan of the steps in a doc of its own: it is one more doc to keep true, and it goes stale the same way.
+- A spec drafted first that guides the code: it is such a plan under another name, which the user ruled out on 2026-11-13.
 
 ## Consequences
 

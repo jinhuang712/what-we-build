@@ -4,7 +4,7 @@ The specs folder explains how each part of the project works, like a technical d
 
 ## What is it
 
-A spec and the code guide each other.
+A spec describes a part as it is built.
 
 - [YES]   the mechanism of one part of the project in a file of its own.
 - [YES]   link a spec to its decisions.
@@ -13,8 +13,8 @@ A spec and the code guide each other.
 - [NO]    the forks behind it, which `specs/decisions/` holds.
 - [NO]    the options weighed on the way, since they are process files.
 - [NO]    a link to another spec or to the doc it serves.
+- [NO]    how a part not built yet will work, which the session that builds it decides from the code then.
 - [WHEN]  the project has a visual interface: it keeps `specs/UIUX.md`, as the [UIUX](UIUX.md) guide says.
-- [WHEN]  a spec is drafted first: it guides the code.
 - [WHEN]  a better implementation lands: it updates the spec.
 
 ## Part

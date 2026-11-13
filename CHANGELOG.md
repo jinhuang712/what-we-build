@@ -15,6 +15,9 @@
 - The docs say what each piece of work is and why, and leave the steps to build it to the session that does it.
   - Before: issues and roadmap tasks carried steps written ahead of the work, which went stale as the code moved.
   - After: an issue's `next` names what the work waits on, and the session that takes it decides how from the code.
+- A spec describes a part as it is built.
+  - Before: a spec could be drafted ahead of the code and guide it.
+  - After: how a part not built yet will work is left to the session that builds it.
 
 ### This repo's docs
 
