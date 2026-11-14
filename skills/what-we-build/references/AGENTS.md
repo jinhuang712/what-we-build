@@ -145,10 +145,10 @@ What just happened?
 
 4 checks, and all must hold:
 
-- A window that never loaded the skill knows from it where to start and how the work goes.
-- That window knows which doc to read before it changes anything.
-- Every line passes the placement test.
-- The legend of the 5 tags is in it.
+- A window that never loaded the skill can start from AGENTS.md and know how the work goes here.
+- That window can name from AGENTS.md alone the doc to read before it changes anything.
+- Every line of AGENTS.md has AGENTS.md as its home by the placement test.
+- AGENTS.md holds the legend of the 5 tags.
 
 ---
 
