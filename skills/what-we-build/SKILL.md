@@ -285,7 +285,7 @@ The [AGENTS](references/AGENTS.md) guide holds the rules that go in the project'
 - [MUST] use tables and diagrams.
 - [MUST] put the answer first.
 - [MUST] use one name for each thing.
-- [MUST] write an ID with its name in link text too, such as "T4: A short skill".
+- [MUST] write an ID with its name in link text too, such as "T1: A short skill".
 - [MUST] list the items instead of a range.
 - [MUST] give each link of a field such as **Decisions**: its own sub-bullet.
 - [MUST] keep ` · ` between the items of a list after a colon.

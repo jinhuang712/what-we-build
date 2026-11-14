@@ -8,7 +8,7 @@ The README called what-we-build a Claude Code skill, and INSTALL and ARCHITECTUR
 
 ## The choice
 
-The skill is written for any agent that loads Agent Skills. The docs name Claude Code only where a step was tried there, such as the install steps and the read limit of T8: A doc read in one go. A rule that depends on one agent's file, such as `CLAUDE.md`, names it as an example.
+The skill is written for any agent that loads Agent Skills. The docs name Claude Code only where a step was tried there, such as the install steps and the read limit of T2: A doc read in one go. A rule that depends on one agent's file, such as `CLAUDE.md`, names it as an example.
 
 ## Not chosen
 

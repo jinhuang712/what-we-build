@@ -65,7 +65,7 @@
 - The one issue in `TODO.md` moves to the new `ISSUES.md`, and ROADMAP puts it in a checkpoint.
 - That issue's idea of a hook moves to `TODO.md`, since an issue names no steps.
 - The docs of this repo take the new format, and `AGENTS.md` asks you once for the whole pass.
-- The feature and checkpoint numbers of this repo skip no number.
+- The feature, checkpoint and goal numbers of this repo skip no number.
   - Before: the numbers skipped places where items had been removed.
   - After: they run without gaps, and a link from outside to an old number now points to another item.
 

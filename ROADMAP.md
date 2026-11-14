@@ -28,7 +28,7 @@ Roadmap
 
 **Status**: ✅
 
-The skill and its guides went into a public repo. GitHub shows the repo as public since 2026-10-12, which proves the release. [T4: A short skill](GOALS.md#t4-a-short-skill) proves only that the skill stays short, and [O1: The core docs on a new project](GOALS.md#o1-the-core-docs-on-a-new-project) proves its features on a new project.
+The skill and its guides went into a public repo. GitHub shows the repo as public since 2026-10-12, which proves the release. [T1: A short skill](GOALS.md#t1-a-short-skill) proves only that the skill stays short, and [O1: The core docs on a new project](GOALS.md#o1-the-core-docs-on-a-new-project) proves its features on a new project.
 
 **Delivers** (3):
 
@@ -39,7 +39,7 @@ The skill and its guides went into a public repo. GitHub shows the repo as publi
 **Exit criteria** (1):
 
 - **Thresholds**
-  - [T4: A short skill](GOALS.md#t4-a-short-skill): no record from when it ended
+  - [T1: A short skill](GOALS.md#t1-a-short-skill): no record from when it ended
 
 ---
 
@@ -107,7 +107,7 @@ The docs carry the work of the new project across windows, in 3 steps:
 - **Objectives**
   - [O2: Context survives compaction](GOALS.md#o2-context-survives-compaction)
 - **Measures**
-  - [M4: Docs that fell behind](GOALS.md#m4-docs-that-fell-behind)
+  - [M2: Docs that fell behind](GOALS.md#m2-docs-that-fell-behind)
 
 ---
 
@@ -115,7 +115,7 @@ The docs carry the work of the new project across windows, in 3 steps:
 
 **Status**: ⬜
 
-[T8: A doc read in one go](GOALS.md#t8-a-doc-read-in-one-go) is met, and [O1: The core docs on a new project](GOALS.md#o1-the-core-docs-on-a-new-project) proves its features on a new project.
+[T2: A doc read in one go](GOALS.md#t2-a-doc-read-in-one-go) is met, and [O1: The core docs on a new project](GOALS.md#o1-the-core-docs-on-a-new-project) proves its features on a new project.
 
 **Delivers** (2):
 
@@ -127,7 +127,7 @@ The docs carry the work of the new project across windows, in 3 steps:
 - **Objectives**
   - [O1: The core docs on a new project](GOALS.md#o1-the-core-docs-on-a-new-project)
 - **Thresholds**
-  - [T8: A doc read in one go](GOALS.md#t8-a-doc-read-in-one-go)
+  - [T2: A doc read in one go](GOALS.md#t2-a-doc-read-in-one-go)
 
 ---
 

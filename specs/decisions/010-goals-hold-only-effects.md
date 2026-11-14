@@ -19,4 +19,4 @@ GOALS holds only effects, each tied to a want or a risk in the proposal. A rule 
 
 ## Consequences
 
-The goals that were rules are gone. A missing want shows as a want with no goal, which is how M4: Docs that fell behind was found. A fact that is a design commitment and can also be checked goes to DESIGNS first.
+The goals that were rules are gone. A missing want shows as a want with no goal, which is how M2: Docs that fell behind was found. A fact that is a design commitment and can also be checked goes to DESIGNS first.

@@ -13,14 +13,14 @@ Goals
 │   └── ⬜ O2: Context survives compaction — questions answered before a compaction are still answered right after it
 ├── Measures
 │   ├── ⬜ M1: Reads before it changes — the share of changes made after reading the owning doc
-│   └── ⬜ M4: Docs that fell behind — claims in the doc set that the work contradicts
+│   └── ⬜ M2: Docs that fell behind — claims in the doc set that the work contradicts
 ├── Benchmarks
 │   └── ⬜ B1: Run quality — 8 checks on 3 project prompts
 ├── Comparisons
 │   └── ⬜ C1: With and without the skill — the prompts of B1: Run quality with and without the skill
 └── Thresholds
-    ├── ✅ T4: A short skill — the body of SKILL.md under 5000 tokens
-    └── ✅ T8: A doc read in one go — every doc within the 25000 tokens of one Claude Code read
+    ├── ✅ T1: A short skill — the body of SKILL.md under 5000 tokens
+    └── ✅ T2: A doc read in one go — every doc within the 25000 tokens of one Claude Code read
 ```
 
 ---
@@ -91,7 +91,7 @@ M1 (%) = 100 × changes made after reading the owning doc / all changes in the s
 
 ---
 
-#### M4: Docs that fell behind
+#### M2: Docs that fell behind
 
 At a checkpoint the docs still say what the project is.
 
@@ -107,7 +107,7 @@ At a checkpoint the docs still say what the project is.
 **Formula**:
 
 ```
-M4 (claims) = claims in the whole doc set that the work now contradicts
+M2 (claims) = claims in the whole doc set that the work now contradicts
 ```
 
 **Last value**: not measured.
@@ -188,7 +188,7 @@ C1 = prompts with a lead above 0 / 3, with the mean lead
 
 ---
 
-#### T4: A short skill
+#### T1: A short skill
 
 [SKILL.md](skills/what-we-build/SKILL.md) is read each time the skill starts, so it stays short enough to read in full.
 
@@ -204,7 +204,7 @@ C1 = prompts with a lead above 0 / 3, with the mean lead
 
 ---
 
-#### T8: A doc read in one go
+#### T2: A doc read in one go
 
 The agent re-reads a whole doc before any edit, so one read must return all of it.
 
@@ -216,4 +216,4 @@ The agent re-reads a whole doc before any edit, so one read must return all of i
 
 **How**: a doc under 25000 bytes passes, since it never has more tokens than bytes. A larger doc passes when one Claude Code read with no offset returns all of it.
 
-**Status**: ✅ 2026-11-15, with CHANGELOG.md the largest at 36305 bytes and one read with no offset returning all of it.
+**Status**: ✅ 2026-11-15, with CHANGELOG.md the largest at 36311 bytes and one read with no offset returning all of it.

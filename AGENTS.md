@@ -172,7 +172,7 @@ What just happened?
 9 rules:
 
 - [MUST] follow the skill's format and placement test, since this repo is the skill's first example.
-- [MUST] keep [SKILL.md](skills/what-we-build/SKILL.md) within [T4: A short skill](GOALS.md#t4-a-short-skill) and put detail in the guides.
+- [MUST] keep [SKILL.md](skills/what-we-build/SKILL.md) within [T1: A short skill](GOALS.md#t1-a-short-skill) and put detail in the guides.
 - [MUST] follow the guidelines in [DESIGNS.md](DESIGNS.md).
 - [MUST] test the skill in real use first, and write test prompts from what they show.
 - [MUST] show a change as its skeleton first and then as a diff of before and after.
