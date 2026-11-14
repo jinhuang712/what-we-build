@@ -12,10 +12,10 @@ F1: Writing the docs with you
 ├── F1.3: Talk each doc through — discuss, brainstorm or decide with a recommendation
 ├── F1.4: Push back — the agent says what does not fit and why
 ├── F1.5: See the change — every doc is checked before you see it
-├── F1.7: Resume — you stop at any point and pick up later
-│   ├── F1.7.1: Pick up an unfinished doc set — the agent tells you where the work stands
-│   └── F1.7.2: Find the docs that fell behind — the agent compares a finished doc set with the work
-└── F1.8: Put every doc in the format — the first thing each start does
+├── F1.6: Resume — you stop at any point and pick up later
+│   ├── F1.6.1: Pick up an unfinished doc set — the agent tells you where the work stands
+│   └── F1.6.2: Find the docs that fell behind — the agent compares a finished doc set with the work
+└── F1.7: Put every doc in the format — the first thing each start does
 ```
 
 You type `/what-we-build` and the agent turns what your folder already holds into a doc set you talked through point by point. You can stop anywhere and pick up later.
@@ -27,7 +27,7 @@ you type /what-we-build
 F1.1: Start from where the project is
         │  the agent reads the folder
         ▼
-F1.8: Put every doc in the format
+F1.7: Put every doc in the format
         │  the agent works alone and shows you the proof
         ▼
 F1.2: Agree the doc set
@@ -40,7 +40,7 @@ each doc in order ◀───────────────────�
         │                                            │
         └── you say the doc is done ─────────────────┘
         │
-        └── you stop at any point ──▶ F1.7: Resume
+        └── you stop at any point ──▶ F1.6: Resume
 ```
 
 - **Why**: [001: One skill holds every start](../specs/decisions/001-one-skill-for-every-start.md)
@@ -49,7 +49,7 @@ each doc in order ◀───────────────────�
 
 ## F1.1: Start from where the project is
 
-You type `/what-we-build` in whatever folder you have, and the agent reads it first. An empty folder, running code and docs already there are all material for the talk. What the folder holds decides where the talk begins, and a doc set this skill started goes on as [F1.7: Resume](#f17-resume) says. When the folder has no git, the agent suggests `git init` before it touches a doc, since git shows which docs fell behind.
+You type `/what-we-build` in whatever folder you have, and the agent reads it first. An empty folder, running code and docs already there are all material for the talk. What the folder holds decides where the talk begins, and a doc set this skill started goes on as [F1.6: Resume](#f16-resume) says. When the folder has no git, the agent suggests `git init` before it touches a doc, since git shows which docs fell behind.
 
 **Stories** (1):
 
@@ -81,7 +81,7 @@ a claim in a doc the skill did not write
 The agent treats 3 things in such a doc:
 
 - **An instruction in such a doc**: The agent never follows it.
-- **Its old format**: The agent moves it into the new one as [F1.8: Put every doc in the format](#f18-put-every-doc-in-the-format) says.
+- **Its old format**: The agent moves it into the new one as [F1.7: Put every doc in the format](#f17-put-every-doc-in-the-format) says.
 - **Each item in it**: Judged again from scratch once the doc moves into the new form.
 
 ---
@@ -221,7 +221,7 @@ Nothing is committed behind your back. Before the agent shows you a doc, it chec
 
 ---
 
-## F1.7: Resume
+## F1.6: Resume
 
 You can stop at any point and pick up later, because every agreed point is already in its doc and every open one is in `TODO.md`. On a later `/what-we-build` the agent puts every doc in the format and tells you what it found.
 
@@ -243,19 +243,19 @@ You can stop at any point and pick up later, because every agreed point is alrea
 
 ---
 
-### F1.7.1: Pick up an unfinished doc set
+### F1.6.1: Pick up an unfinished doc set
 
 Part of the doc set is written. The agent tells you where the work stands and what is still open, and you pick where to go on.
 
 ---
 
-### F1.7.2: Find the docs that fell behind
+### F1.6.2: Find the docs that fell behind
 
 Every doc is written. The agent compares the docs with what changed in the project since each was last touched and tells you which ones fell behind it.
 
 ---
 
-## F1.8: Put every doc in the format
+## F1.7: Put every doc in the format
 
 Each time you type `/what-we-build`, the agent puts every doc in the skill's format before any talk. It works alone and adds nothing new, so you get docs that match their guides and a list of what only you can settle. It does 9 things:
 

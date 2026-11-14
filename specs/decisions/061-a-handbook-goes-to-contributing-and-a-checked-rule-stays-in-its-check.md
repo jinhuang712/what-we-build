@@ -12,7 +12,7 @@ The placement test asks two questions before the one that names `AGENTS.md`. A r
 
 ## Not chosen
 
-- Drop the copy of *While you work* and send each window to the skill: the reason of decision 032 still holds, since 4 of 6 compactions on an editor went on without the reread.
+- Drop the copy of *While you work* and send each window to the skill: the reason of decision 032 (AGENTS.md keeps a copy of the rules that the host loads) still holds, since 4 of 6 compactions on an editor went on without the reread.
 - A guide that makes `AGENTS.md` answer a fixed set of questions: the skill writes only part of `AGENTS.md`, and a guide would make it own the whole file.
 - A size limit on `AGENTS.md`: a limit says when to cut and not where a line goes.
 

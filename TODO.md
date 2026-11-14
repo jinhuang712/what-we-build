@@ -28,5 +28,7 @@
 
 - description: A hook could make a compacted window read the docs again, while the skill itself stays Markdown only.
 - created: 2026-11-13
-- found: I1: A compacted window goes on without the reread, whose next steps held it until decision 063.
-- related: [I1: A compacted window goes on without the reread](ISSUES.md#i1-a-compacted-window-goes-on-without-the-reread)
+- found: I1: A compacted window goes on without the reread, whose next steps held it until the docs stopped naming steps.
+- related:
+  - [I1: A compacted window goes on without the reread](ISSUES.md#i1-a-compacted-window-goes-on-without-the-reread)
+  - [063: The docs say what the work is, and the session that does it decides how](specs/decisions/063-the-docs-say-what-the-work-is-and-the-session-that-does-it-decides-how.md)

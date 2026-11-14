@@ -99,7 +99,7 @@ At a checkpoint the docs still say what the project is.
 
 **Checks** (2):
 
-- [F1.7.2: Find the docs that fell behind](features/F1-writing-the-docs-with-you.md#f172-find-the-docs-that-fell-behind)
+- [F1.6.2: Find the docs that fell behind](features/F1-writing-the-docs-with-you.md#f162-find-the-docs-that-fell-behind)
 - [DESIGNS 2: The docs are the state](DESIGNS.md#2-the-docs-are-the-state)
 
 **How**: a reader who did not write the change reads the whole doc set against the work.
@@ -200,7 +200,7 @@ C1 = prompts with a lead above 0 / 3, with the mean lead
 
 **How**: estimate the tokens of the body as its bytes divided by 3. A token of English text holds more than 3 bytes, so the estimate errs high.
 
-**Status**: ✅ about 4640 tokens from 13929 bytes on 2026-11-15.
+**Status**: ✅ about 4730 tokens from 14195 bytes on 2026-11-15.
 
 ---
 
@@ -216,4 +216,4 @@ The agent re-reads a whole doc before any edit, so one read must return all of i
 
 **How**: a doc under 25000 bytes passes, since it never has more tokens than bytes. A larger doc passes when one Claude Code read with no offset returns all of it.
 
-**Status**: ✅ 2026-11-15, with CHANGELOG.md the largest at 35554 bytes and one read with no offset returning all of it.
+**Status**: ✅ 2026-11-15, with CHANGELOG.md the largest at 36305 bytes and one read with no offset returning all of it.

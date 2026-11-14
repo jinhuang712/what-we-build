@@ -32,7 +32,7 @@
 
 ### Writing a doc
 
-4 changes:
+6 changes:
 
 - Every list of tagged lines uses one of two families of tags.
   - Before: four tags, and `[YES]` and `[NO]` said both what a thing is and what to do.
@@ -49,16 +49,25 @@
 - `AGENTS.md` has a guide of its own.
   - Before: it was the one doc with no guide, and its work rules sat in `SKILL.md`.
   - After: the AGENTS guide holds the work rules, and `SKILL.md` stays within its size limit.
+- The placement test names a home for the reasons, the terms and the front door.
+  - Before: a fact about why the project exists, what a term means or what a visitor reads first had no question that named its doc.
+  - After: 3 more questions send them to PROPOSAL, GLOSSARY and README.
+- The start pass writes the legend of the 5 tags into `AGENTS.md`.
+  - Before: the start rule named only the read order, the layout and the work rules.
+  - After: the legend is part of what the pass writes.
 
 ---
 
 ### This repo's docs
 
-3 changes:
+4 changes:
 
-- The one issue in `TODO.md` moves to the new `ISSUES.md`, and CP2.9 delivers it.
+- The one issue in `TODO.md` moves to the new `ISSUES.md`, and ROADMAP puts it in a checkpoint.
 - That issue's idea of a hook moves to `TODO.md`, since an issue names no steps.
 - The docs of this repo take the new format, and `AGENTS.md` asks you once for the whole pass.
+- The feature and checkpoint numbers of this repo skip no number.
+  - Before: the numbers skipped places where items had been removed.
+  - After: they run without gaps, and a link from outside to an old number now points to another item.
 
 ---
 
@@ -366,11 +375,11 @@
 
 ### Install
 
-4 changes:
+2 changes:
 
 - what-we-build installs as a personal skill, and the plugin is gone.
-- Before, you installed it with `claude plugin install` and typed `/what-we-build:what-we-build`.
-- Now you clone the repo, link its skill folder into `~/.claude/skills` and type `/what-we-build`.
+  - Before, you installed it with `claude plugin install` and typed `/what-we-build:what-we-build`.
+  - Now you clone the repo, link its skill folder into `~/.claude/skills` and type `/what-we-build`.
 - To move over, uninstall the plugin and follow INSTALL.md.
 
 ---
@@ -410,7 +419,7 @@
 
 ### The doc set
 
-24 changes:
+23 changes:
 
 - Every guide is rewritten, and SKILL.md is half as long.
 - New guides cover `specs/` and `specs/decisions/`, ARCHITECTURE and INSTALL.
@@ -425,7 +434,7 @@
 - An open question lives in TODO.md as a `DISCUSSION`.
 - A skeleton suggests a form, and you change it where the content needs another.
 - The default layout puts the reasons at the root with `specs/` and `plan/` beside them.
-- Before, every doc sat at the root.
+  - Before, every doc sat at the root.
 - PROPOSAL writes *Pain points* only when there are pains, each in its own section.
 - PROPOSAL drops *How it works*, *Approach* and *How we know it works* because other docs own them.
 - PHILOSOPHY drops *Reflections* and argues in prose with any structure that shows the thought.

@@ -14,12 +14,12 @@ Status: ✅ done · 🟨 in progress · ❔ claimed and not yet run · ⬜ not s
 Roadmap
 ├── ✅ CP1: Write and publish — the skill and its guides in a public repo
 ├── 🟨 CP2: Rebuilt and proven on a new project — the rebuilt skill holds up on a project it did not grow from
-│   ├── ⬜ CP2.8: The talk is proven — a new project's core docs come out of the talk
-│   ├── ⬜ CP2.9: The context is proven — the docs carry the work across windows
-│   └── ⬜ CP2.10: The doc set is proven — the docs a project grows into and their layout
-└── ⬜ CP4: Proven useful — runs with the skill beat runs without it
-    ├── ⬜ CP4.3: Run quality is measured — three prompts scored
-    └── ⬜ CP4.4: The skill leads — it beats the same agent without it
+│   ├── ⬜ CP2.1: The talk is proven — a new project's core docs come out of the talk
+│   ├── ⬜ CP2.2: The context is proven — the docs carry the work across windows
+│   └── ⬜ CP2.3: The doc set is proven — the docs a project grows into and their layout
+└── ⬜ CP3: Proven useful — runs with the skill beat runs without it
+    ├── ⬜ CP3.1: Run quality is measured — three prompts scored
+    └── ⬜ CP3.2: The skill leads — it beats the same agent without it
 ```
 
 ---
@@ -52,13 +52,13 @@ The skill was rebuilt around a project's context in this repo, and it is proven 
 **Exit criteria** (3):
 
 - **Sub-checkpoints**
-  - [CP2.8: The talk is proven](#cp28-the-talk-is-proven) is met.
-  - [CP2.9: The context is proven](#cp29-the-context-is-proven) is met.
-  - [CP2.10: The doc set is proven](#cp210-the-doc-set-is-proven) is met.
+  - [CP2.1: The talk is proven](#cp21-the-talk-is-proven) is met.
+  - [CP2.2: The context is proven](#cp22-the-context-is-proven) is met.
+  - [CP2.3: The doc set is proven](#cp23-the-doc-set-is-proven) is met.
 
 ---
 
-### CP2.8: The talk is proven
+### CP2.1: The talk is proven
 
 **Status**: ⬜
 
@@ -74,7 +74,7 @@ A new project's core docs come out of the talk with the skill, in 2 steps:
 - [F1.3: Talk each doc through](features/F1-writing-the-docs-with-you.md#f13-talk-each-doc-through)
 - [F1.4: Push back](features/F1-writing-the-docs-with-you.md#f14-push-back)
 - [F1.5: See the change](features/F1-writing-the-docs-with-you.md#f15-see-the-change)
-- [F1.8: Put every doc in the format](features/F1-writing-the-docs-with-you.md#f18-put-every-doc-in-the-format)
+- [F1.7: Put every doc in the format](features/F1-writing-the-docs-with-you.md#f17-put-every-doc-in-the-format)
 
 **Exit criteria** (2):
 
@@ -85,7 +85,7 @@ A new project's core docs come out of the talk with the skill, in 2 steps:
 
 ---
 
-### CP2.9: The context is proven
+### CP2.2: The context is proven
 
 **Status**: ⬜
 
@@ -97,7 +97,7 @@ The docs carry the work of the new project across windows, in 3 steps:
 
 **Delivers** (4):
 
-- [F1.7: Resume](features/F1-writing-the-docs-with-you.md#f17-resume)
+- [F1.6: Resume](features/F1-writing-the-docs-with-you.md#f16-resume)
 - [F2.1: Keep the context while you work](features/F2-keeping-the-context.md#f21-keep-the-context-while-you-work)
 - [F2.2: A wiki when others build on it](features/F2-keeping-the-context.md#f22-a-wiki-when-others-build-on-it)
 - [I1: A compacted window goes on without the reread](ISSUES.md#i1-a-compacted-window-goes-on-without-the-reread)
@@ -111,7 +111,7 @@ The docs carry the work of the new project across windows, in 3 steps:
 
 ---
 
-### CP2.10: The doc set is proven
+### CP2.3: The doc set is proven
 
 **Status**: ⬜
 
@@ -131,7 +131,7 @@ The docs carry the work of the new project across windows, in 3 steps:
 
 ---
 
-## CP4: Proven useful
+## CP3: Proven useful
 
 **Status**: ⬜
 
@@ -142,12 +142,12 @@ Runs with the skill beat runs without it.
 **Exit criteria** (2):
 
 - **Sub-checkpoints**
-  - [CP4.3: Run quality is measured](#cp43-run-quality-is-measured) is met.
-  - [CP4.4: The skill leads](#cp44-the-skill-leads) is met.
+  - [CP3.1: Run quality is measured](#cp31-run-quality-is-measured) is met.
+  - [CP3.2: The skill leads](#cp32-the-skill-leads) is met.
 
 ---
 
-### CP4.3: Run quality is measured
+### CP3.1: Run quality is measured
 
 **Status**: ⬜
 
@@ -160,7 +160,7 @@ Three realistic project prompts are chosen and every run on them is scored.
 
 ---
 
-### CP4.4: The skill leads
+### CP3.2: The skill leads
 
 **Status**: ⬜
 

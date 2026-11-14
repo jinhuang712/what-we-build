@@ -6,7 +6,7 @@ Decided: 2026-11-14
 
 ## The problem
 
-Decision 029, which this one replaces, gave every guide four tags: `[YES]`, `[NO]`, `[MAYBE]` and `[WHEN]`. Three things went wrong in use:
+Decision 029 (A guide is written in tagged lines), which this one replaces, gave every guide four tags: `[YES]`, `[NO]`, `[MAYBE]` and `[WHEN]`. Three things went wrong in use:
 
 - **Two jobs for one tag**: `[YES]` and `[NO]` said what a thing is and is not in the core idea of a guide, and what to do and never do in the work rules of SKILL.md and AGENTS.md.
 - **A soft tag with two meanings**: `[MAYBE]` meant "allowed" in one place and "better" in another.
@@ -48,7 +48,7 @@ SKILL.md and AGENTS.md each carry a legend of the 5 tags. The rest of the doc fo
 - **Every `[WHEN]` as a `[MUST]` sentence**: the condition stays inside the sentence, where a reader cannot see the branches.
 - **A flat tree of one-line cases**: it is the old list with arrows, and the user asked for more depth.
 - **A tree for every `[WHEN]`**: a tree of one case draws nothing.
-- **One section for definitions and another for rules**: 029 turned it down, and the tags already tell the kind.
+- **One section for definitions and another for rules**: the decision it replaces turned it down, and the tags already tell the kind.
 
 ---
 

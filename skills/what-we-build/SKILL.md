@@ -53,7 +53,7 @@ Read the folder, then put every doc in the skill's format before any talk. Ask t
 - [MUST] judge every item against its guide again, even one marked done.
 - [MUST] rebuild a structure that breaks its guide.
 - [MUST] open `AGENTS.md` with the rule to read again after a compaction.
-- [MUST] write in `AGENTS.md`: a read order · a layout · every rule of *While you work*.
+- [MUST] write in `AGENTS.md`: a read order · a layout · the legend of the 5 tags · every rule of *While you work*.
 - [MUST] judge every line of `AGENTS.md` again by the placement test.
 - [MUST] end with a report of 6 parts:
   - the proof for each doc
@@ -234,10 +234,11 @@ Every item another doc may point to carries an ID in the format below, in 6 docs
 
 A fact lives in the doc that owns it. The same detail in two docs is a second home, and the two drift apart. Each doc still reads on its own, so a summary keeps enough to make sense there. When a fact changes, update its summaries in the same change.
 
-To find the owner, run the placement test: ask these 17 questions in order. The first yes names the fact's home. When none fits, ask the user.
+To find the owner, run the placement test: ask these 20 questions in order. The first yes names the fact's home. When none fits, ask the user.
 
 | Question | Home |
 |---|---|
+| Is it the reason the project exists, what it wants or who it is for? | `PROPOSAL.md` |
 | Is it a stance that steers the whole project, not only how it is built? | `PHILOSOPHY.md` |
 | Is it a commitment the whole design must meet? | `DESIGNS.md` |
 | Does a test, a hook or a linter hold it? | the check itself |
@@ -246,6 +247,7 @@ To find the owner, run the placement test: ask these 17 questions in order. The 
 | Is it an effect the project must have, with a test or a number? | `GOALS.md` |
 | Is it agreed work that adds no capability, such as a fix or a refactor? | `ISSUES.md` |
 | Is it a command, its output or an exit code? | `CLI.md` |
+| Is it what a term of the project means? | `GLOSSARY.md` |
 | Can the user see it or do it? | `FEATURES.md` for what happens · `specs/UIUX.md` for how it looks |
 | Is it a feature the project will not build? | `FEATURES.md` → *Not planned* |
 | Is it a choice between ways, with the others not taken? | `specs/decisions/` |
@@ -255,6 +257,7 @@ To find the owner, run the placement test: ask these 17 questions in order. The 
 | Is it how to install, update or remove it? | `INSTALL.md` |
 | Is it about when, or about progress? | `ROADMAP.md` |
 | Did it ship in a release? | `CHANGELOG.md` |
+| Is it what a visitor reads first, such as what it is and how to start? | `README.md` |
 
 Each guide says which docs its doc links to. A link goes one way: from the doc that names a thing to the doc that holds it.
 
