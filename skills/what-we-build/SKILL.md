@@ -90,7 +90,7 @@ What does the pass meet?
 
 ## The doc set
 
-Every doc has a guide. The guide says what the doc holds and how to write it. `AGENTS.md` has no guide, because *Start* and *While you work* already cover it.
+Every doc has a guide. The guide says what the doc holds and how to write it.
 
 9 rules:
 
@@ -116,10 +116,11 @@ Pick the docs the project needs, and let the user decide. The core docs are wher
 | `ROADMAP.md` | When, and how far along? | [ROADMAP](references/ROADMAP.md) |
 | `README.md` | What is this, and how do I start? | [README](references/README.md) |
 
-The other docs join when the project needs them, 13 of them:
+The other docs join when the project needs them, 14 of them:
 
 | Doc | Add when | Guide |
 |---|---|---|
+| `AGENTS.md` | written at every start | [AGENTS](references/AGENTS.md) |
 | `ISSUES.md` | recommended from the start | [ISSUES](references/ISSUES.md) |
 | `TODO.md` | recommended from the start | [TODO](references/TODO.md) |
 | `CHANGELOG.md` | recommended from the start | [CHANGELOG](references/CHANGELOG.md) |
@@ -268,82 +269,7 @@ Each guide says which docs its doc links to. A link goes one way: from the doc t
 
 ## While you work
 
-These rules go in the project's `AGENTS.md`, so they reach a window that never loads this skill. The file carries the legend of the 5 tags too.
-
-6 rules:
-
-- [MUST] follow these rules strictly unless the user rejects one.
-- [MUST] read every doc you work on in full.
-- [MUST] scan these to see where things stand: `ROADMAP.md` · `ISSUES.md` · `TODO.md` · `GOALS.md`.
-- [NEVER] give a doc to a subagent to read or write.
-- [NEVER] use a script or a search in place of reading a doc in full.
-- [NEVER] check the goals for a small change.
-
-Work meets 14 cases. Follow every branch that applies, since several can hold at once:
-
-```
-What is happening?
-├── The user stops you
-│   └── stop at once, with all your agents
-├── A doc and something disagree
-│   ├── The user says something a doc contradicts
-│   │   └── say so before you act
-│   └── You find a contradiction
-│       ├── tell the user
-│       └── pick no side
-├── You are about to change something
-│   ├── read the doc that owns it first
-│   └── The work needs the code
-│       └── a subagent may read it
-├── You change something
-│   ├── check what you touched against the rules
-│   ├── You make a choice the DECISIONS guide counts as one
-│   │   └── write it down at once
-│   ├── You change a fact or a rule
-│   │   └── search the docs for what it now contradicts
-│   ├── Something in the tree below happens
-│   │   └── update the docs it names in the same change
-│   └── The change lands
-│       └── before you report, fix what it left behind in the docs and `TODO.md`
-├── A piece of work ends
-│   ├── The work at hand is done and nothing is next
-│   │   └── go through `TODO.md` with the user
-│   └── A checkpoint ends or a release is near
-│       ├── check the goals it names
-│       └── A checkpoint ends
-│           └── run the skill's start pass if it is installed
-└── Other developers build on the project
-    ├── say it may need a wiki
-    └── let the user pick its form
-```
-
-Update only the docs an event affects.
-
-```
-What just happened?
-├── A requirement was agreed
-│   ├── FEATURES           what it does
-│   ├── ROADMAP            when it comes
-│   └── GOALS              the effect it must have
-├── Other work was agreed
-│   ├── ISSUES             what it is and why
-│   └── ROADMAP            when it comes
-├── A change was done
-│   ├── CHANGELOG          what shipped
-│   ├── FEATURES           its status
-│   ├── ROADMAP            its progress
-│   ├── ISSUES             without the issue it did
-│   ├── specs/             how the part works now
-│   ├── ARCHITECTURE       how the parts fit now
-│   ├── CLI                how it is called now
-│   └── README, INSTALL    how it is used now
-├── A decision was made       decisions/
-├── A question stayed open    TODO
-├── A todo was done           delete it from TODO
-├── A number moved            GOALS
-├── A commitment changed      DESIGNS
-└── A new term appeared       GLOSSARY
-```
+The [AGENTS](references/AGENTS.md) guide holds the rules that go in the project's `AGENTS.md`, so they reach a window that never loads this skill.
 
 ---
 

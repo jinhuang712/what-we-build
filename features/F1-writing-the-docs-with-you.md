@@ -126,7 +126,7 @@ The agent proposes the docs and you decide which ones come, in 3 parts:
 `AGENTS.md` holds the rules that every new window reads before it works. The agent writes them all at the start, and you reject any you do not want. It has 4 parts:
 
 - **Its first rule**: Read everything again after a compaction.
-- **What it holds**: A read order, a layout and the work rules of [F2.1: Keep the context while you work](F2-keeping-the-context.md#f21-keep-the-context-while-you-work).
+- **What it holds**: A read order, a layout, the legend of the 5 tags and the work rules of [F2.1: Keep the context while you work](F2-keeping-the-context.md#f21-keep-the-context-while-you-work).
 - **A rule you reject**: It leaves `AGENTS.md`, and the exception goes in its place until you take it back.
 - **Your agent reads another file such as `CLAUDE.md`**: The agent makes that file load `AGENTS.md`.
 
@@ -261,7 +261,7 @@ Each time you type `/what-we-build`, the agent puts every doc in the skill's for
 
 - **Each item**: Judged again from scratch, and those marked done too.
 - **A structure that breaks its guide**: Rebuilt with its IDs.
-- **`AGENTS.md`**: Every line judged again by the placement test, since no guide covers it.
+- **`AGENTS.md`**: Every line judged again against its guide and by the placement test.
 - **A fact that leaves a doc**: The agent says so.
 - **What only you can give**: It goes to `TODO.md` as a `DISCUSSION`.
 - **Approval**: The agent asks once for the whole pass.

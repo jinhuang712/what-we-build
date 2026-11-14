@@ -6,17 +6,6 @@
 
 ---
 
-### [P1][DISCUSSION] SKILL.md is over its size limit
-
-- description: The body of `SKILL.md` is 17097 bytes, about 5699 tokens, and the limit is 5000 tokens. The trees that replaced the `[WHEN]` lines made it longer.
-- created: 2026-11-15
-- status: OPEN
-- found: the byte count after the five tags and the trees went in
-- blocks: T4: A short skill, which stands at ❌ until this is settled
-- next: the user picks between moving *While you work* into a new `AGENTS.md` guide, which frees about 4000 bytes, and raising the limit
-
----
-
 ### [P2][DISCUSSION] Should the 35 decisions take the new format?
 
 - description: The decisions in `specs/decisions/` are dated records with no tagged lines, so the new format would only add `---` lines and counts to them.

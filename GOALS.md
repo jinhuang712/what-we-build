@@ -19,7 +19,7 @@ Goals
 ├── Comparisons
 │   └── ⬜ C1: With and without the skill — the prompts of B1: Run quality with and without the skill
 └── Thresholds
-    ├── ❌ T4: A short skill — the body of SKILL.md under 5000 tokens
+    ├── ✅ T4: A short skill — the body of SKILL.md under 5000 tokens
     └── ✅ T8: A doc read in one go — every doc within the 25000 tokens of one Claude Code read
 ```
 
@@ -200,7 +200,7 @@ C1 = prompts with a lead above 0 / 3, with the mean lead
 
 **How**: estimate the tokens of the body as its bytes divided by 3. A token of English text holds more than 3 bytes, so the estimate errs high.
 
-**Status**: ❌ about 5699 tokens from 17097 bytes on 2026-11-15, over the limit once the conditions became trees.
+**Status**: ✅ about 4640 tokens from 13921 bytes on 2026-11-15.
 
 ---
 

@@ -29,7 +29,7 @@
 
 ### Writing a doc
 
-3 changes:
+4 changes:
 
 - Every list of tagged lines uses one of two families of tags.
   - Before: four tags, and `[YES]` and `[NO]` said both what a thing is and what to do.
@@ -40,6 +40,9 @@
 - Docs follow a format of their own.
   - Before: a list had no count, and a heading had no mark above it.
   - After: a list opens with its count, a `---` line stands above every heading after the first, and a bullet with a key reads `**Key**: One whole sentence.`.
+- `AGENTS.md` has a guide of its own.
+  - Before: it was the one doc with no guide, and its work rules sat in `SKILL.md`.
+  - After: the AGENTS guide holds the work rules, and `SKILL.md` stays within its size limit.
 
 ---
 
