@@ -158,7 +158,7 @@ The user set these rules against the skill, and they hold until the user takes t
 
 2 rules:
 
-- [MUST] check that each list of tagged lines in `skills/` holds one family of tags in the order of the legend, and that the count before it is right.
+- [MUST] check that each list of tagged lines in `skills/` holds one family of tags in the order of the legend, and that the count before each list and each tree is right.
 - [MUST] check that what you added to `skills/` is Markdown in our own words, with examples that meet [DESIGNS 3: Examples the reader knows](DESIGNS.md#3-examples-the-reader-knows).
 
 ---

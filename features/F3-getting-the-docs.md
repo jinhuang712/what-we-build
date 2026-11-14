@@ -126,7 +126,7 @@ You choose where the docs live, and each doc keeps its name wherever it sits. Yo
 
 ## F3.5: Wording rules
 
-The docs come out in plain and precise English, so a reader finds a fact fast and understands it the first time. The same 14 rules hold in every doc.
+The docs come out in plain and precise English, so a reader finds a fact fast and understands it the first time. The same rules hold in every doc, and the table sorts them in 14 kinds.
 
 | What | How it is written |
 |---|---|

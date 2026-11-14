@@ -15,7 +15,7 @@ A writer follows 1 rule and the tree below:
 
 - [MUST] write from the user's side: what they can now do or what no longer breaks.
 
-The changelog may meet 2 cases. Follow every branch that applies:
+The changelog may meet 3 cases. Follow every branch that applies:
 
 ```
 What happens in the project?

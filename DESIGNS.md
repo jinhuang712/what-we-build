@@ -13,7 +13,7 @@ what-we-build is designed around 4 guidelines:
 
 ## 1. A short core with detail beside it
 
-The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in full each time the skill starts and after each compaction. A guide left for a step to point to was never read in the runs before 2026-11-04. [SKILL.md](skills/what-we-build/SKILL.md) still holds only what the agent always needs and stays within a size limit, so the detail sits in the guides. The cost is the whole skill read at every start, about 60000 bytes on 2026-11-04.
+The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in full each time the skill starts and after each compaction. A guide left for a step to point to was never read in the runs before 2026-11-04. [SKILL.md](skills/what-we-build/SKILL.md) still holds only what the agent always needs and stays within a size limit, so the detail sits in the guides. The cost is the whole skill read at every start, about 79000 bytes on 2026-11-15.
 
 **Ask**: is this needed for every doc, or only for one?
 

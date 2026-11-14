@@ -35,7 +35,7 @@ A writer follows these 9 rules and the tree below:
 - [NEVER] write a story in a template such as "As a … I want … so that …".
 - [NEVER] link to GOALS or ROADMAP, since they link to FEATURES.
 
-The writer may meet 4 cases. Follow every branch that applies:
+The writer may meet 5 cases. Follow every branch that applies:
 
 ```
 What does the writer meet?
