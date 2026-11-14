@@ -59,6 +59,6 @@ Features
 - **More docs than the project needs**: Only a doc with a job gets kept true.
 - **Choosing how a product should feel**: That is the user's call, and the skill records the user's words when they bring them.
 - **Writing or shaping a wiki**: What it holds depends on the project, so the skill only says when one may be needed ([F2.2: A wiki when others build on it](features/F2-keeping-the-context.md#f22-a-wiki-when-others-build-on-it)).
-- **A whole `AGENTS.md`**: The skill recommends only the read order, the layout and the work rules, since Claude Code's `/init` writes the rest from the code.
+- **A whole `AGENTS.md`**: The skill recommends only 4 things: the read order · the layout · the legend of the 5 tags · the work rules, since Claude Code's `/init` writes the rest from the code.
 - **Standard texts such as LICENSE**: They need a choice of a standard text, not a discussion.
 - **Scripts that check the docs**: The skill is Markdown only, so a reader checks the links and the facts ([037: The skill is written for any agent](specs/decisions/037-the-skill-is-written-for-any-agent.md)).

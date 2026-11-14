@@ -49,11 +49,10 @@ The layout has 5 facts:
 
 ## While you work
 
-6 rules:
+5 rules:
 
 - [MUST] follow these rules strictly unless the user rejects one.
 - [MUST] read each doc you work on in the main window, in full.
-- [MUST] track where the project stands by scanning these: [ROADMAP.md](ROADMAP.md) · [ISSUES.md](ISSUES.md) · [TODO.md](TODO.md) · [GOALS.md](GOALS.md).
 - [NEVER] hand a doc to a subagent to read or write.
 - [NEVER] use a script or a search in place of reading a doc in full.
 - [NEVER] check the goals for a small change.
@@ -79,7 +78,7 @@ What is happening?
 │   │   └── write it in `specs/decisions/` at once
 │   ├── You change a fact or a rule
 │   │   └── search the docs for what it now contradicts
-│   ├── Something in the tree below happens
+│   ├── Something in the update tree below happens
 │   │   └── update the docs it names in the same change
 │   ├── The change is made
 │   │   └── run the check in *Writing a doc* of SKILL.md on what it touched
@@ -98,6 +97,45 @@ What is happening?
 ```
 
 The tree names [SKILL.md](skills/what-we-build/SKILL.md) · [TODO.md](TODO.md) · [GOALS.md](GOALS.md) · the [DECISIONS guide](skills/what-we-build/references/DECISIONS.md).
+
+Read only the docs the work needs.
+
+```
+What do you read?
+├── Your window is new or was compacted
+│   └── read again as the rule at the top says, then every doc in the read order
+├── You need to know where things stand
+│   └── scan ROADMAP · ISSUES · TODO · GOALS
+├── You are about to change something
+│   └── What does it change?
+│       ├── Why the project exists or how it thinks
+│       │   ├── its reason, its wants or who it is for           PROPOSAL
+│       │   ├── a stance that steers the whole project           PHILOSOPHY
+│       │   └── a commitment the design must meet                DESIGNS
+│       ├── What it does, and when
+│       │   ├── what the user sees or does                       FEATURES
+│       │   ├── how a screen looks                               specs/UIUX
+│       │   ├── a command, its output or an exit code            CLI
+│       │   ├── an effect with a test or a number                GOALS
+│       │   ├── when it comes or how far along it is             ROADMAP
+│       │   ├── agreed work that adds no capability              ISSUES
+│       │   ├── a question nobody has answered                   TODO
+│       │   └── what shipped in a release                        CHANGELOG
+│       ├── How it is built
+│       │   ├── how the parts fit                                specs/ARCHITECTURE
+│       │   ├── how a part works inside                          specs/
+│       │   └── a choice between ways                            specs/decisions/
+│       └── How it is used and kept
+│           ├── what a visitor reads first                       README
+│           ├── how to install it                                INSTALL
+│           ├── how to set up, run the checks or send a change   CONTRIBUTING
+│           ├── a term of the project                            GLOSSARY
+│           └── a rule for how the work is done                  AGENTS
+└── A doc and something disagree
+    └── read the doc that owns the fact and the thing that disagrees with it
+```
+
+The tree names these docs of this repo: [PROPOSAL.md](PROPOSAL.md) · [PHILOSOPHY.md](PHILOSOPHY.md) · [DESIGNS.md](DESIGNS.md) · [FEATURES.md](FEATURES.md) · [GOALS.md](GOALS.md) · [ROADMAP.md](ROADMAP.md) · [ISSUES.md](ISSUES.md) · [TODO.md](TODO.md) · [CHANGELOG.md](CHANGELOG.md) · [README.md](README.md) · [INSTALL.md](INSTALL.md) · [ARCHITECTURE.md](specs/ARCHITECTURE.md) · [specs/decisions/](specs/decisions/).
 
 Update only the docs an event affects.
 

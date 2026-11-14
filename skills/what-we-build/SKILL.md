@@ -288,7 +288,7 @@ The [AGENTS](references/AGENTS.md) guide holds the rules that go in the project'
 - [MUST] keep ` · ` between the items of a list after a colon.
 - [MUST] give a number its source, or leave it open.
 - [MUST] write dates as `YYYY-MM-DD`.
-- [MUST] link an ID, a file or a folder a doc names, wherever its guide allows.
+- [MUST] link what a doc names, wherever its guide allows: an ID · a file · a folder.
 - [MUST] give each item of a list that outgrows one line a sub-bullet.
 - [MUST] write a count before a list.
 - [MUST] put a `---` line above every heading after the first, with a blank line before it.

@@ -14,7 +14,7 @@ FEATURES.md holds these 3 things and leaves out these 7:
 
 - [YES] each feature's behavior from the user's side.
 - [YES] each feature's status.
-- [YES] each feature's stories, one sentence each, that say who does what and for what.
+- [YES] each feature's stories in one sentence each that say who does what and for what.
 - [NO] whether it works in real use, which GOALS holds.
 - [NO] how a feature works inside, which `specs/` holds.
 - [NO] the choices behind a feature, which `specs/decisions/` holds.

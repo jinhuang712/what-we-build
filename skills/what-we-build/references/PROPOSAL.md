@@ -49,7 +49,7 @@ A writer follows these 7 rules:
 
 A writer follows 1 rule:
 
-- [MUST] write the want from the pain, not from what the code does, when the project already has code.
+- [MUST] write the want from the pain rather than from what the code does, when the project already has code.
 
 **A pain** is this 1 thing and is not this 1:
 

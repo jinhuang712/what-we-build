@@ -14,13 +14,13 @@ AGENTS.md holds these 5 things and leaves out these 3:
 - [YES] the legend of the 5 tags.
 - [YES] the work rules, which *While you work* below gives.
 - [NO] what the code already shows.
-- [NO] how to set up, run the checks or send a change, which CONTRIBUTING holds.
-- [NO] a rule a test, a hook or a linter holds, since the check itself holds it.
+- [NO] the handbook, which CONTRIBUTING holds: how to set up · run the checks · send a change.
+- [NO] a rule that a check holds, since the check itself holds it.
 
 A writer follows these 2 rules:
 
 - [MUST] open with the rule to read everything again after a compaction.
-- [MUST] sort every list of rules by tag, `[MUST]` then `[NEVER]` then `[BETTER]`, also when the project's own rules join the work rules.
+- [MUST] sort every list of rules by tag: `[MUST]` · `[NEVER]` · `[BETTER]`, also when the project's own rules join the work rules.
 
 ---
 
@@ -28,11 +28,10 @@ A writer follows these 2 rules:
 
 These rules go in the project's `AGENTS.md`, so they reach a window that never loads this skill. The file carries the legend of the 5 tags too.
 
-6 rules:
+5 rules:
 
 - [MUST] follow these rules strictly unless the user rejects one.
 - [MUST] read every doc you work on in full.
-- [MUST] scan these to see where things stand: `ROADMAP.md` · `ISSUES.md` · `TODO.md` · `GOALS.md`.
 - [NEVER] give a doc to a subagent to read or write.
 - [NEVER] use a script or a search in place of reading a doc in full.
 - [NEVER] check the goals for a small change.
@@ -59,7 +58,7 @@ What is happening?
 │   │   └── write it down at once
 │   ├── You change a fact or a rule
 │   │   └── search the docs for what it now contradicts
-│   ├── Something in the tree below happens
+│   ├── Something in the update tree below happens
 │   │   └── update the docs it names in the same change
 │   └── The change lands
 │       └── before you report, fix what it left behind in the docs and `TODO.md`
@@ -73,6 +72,43 @@ What is happening?
 └── Other developers build on the project
     ├── say it may need a wiki
     └── let the user pick its form
+```
+
+Read only the docs the work needs.
+
+```
+What do you read?
+├── Your window is new or was compacted
+│   └── read again as the rule at the top says, then every doc in the read order
+├── You need to know where things stand
+│   └── scan ROADMAP · ISSUES · TODO · GOALS
+├── You are about to change something
+│   └── What does it change?
+│       ├── Why the project exists or how it thinks
+│       │   ├── its reason, its wants or who it is for           PROPOSAL
+│       │   ├── a stance that steers the whole project           PHILOSOPHY
+│       │   └── a commitment the design must meet                DESIGNS
+│       ├── What it does, and when
+│       │   ├── what the user sees or does                       FEATURES
+│       │   ├── how a screen looks                               specs/UIUX
+│       │   ├── a command, its output or an exit code            CLI
+│       │   ├── an effect with a test or a number                GOALS
+│       │   ├── when it comes or how far along it is             ROADMAP
+│       │   ├── agreed work that adds no capability              ISSUES
+│       │   ├── a question nobody has answered                   TODO
+│       │   └── what shipped in a release                        CHANGELOG
+│       ├── How it is built
+│       │   ├── how the parts fit                                specs/ARCHITECTURE
+│       │   ├── how a part works inside                          specs/
+│       │   └── a choice between ways                            specs/decisions/
+│       └── How it is used and kept
+│           ├── what a visitor reads first                       README
+│           ├── how to install it                                INSTALL
+│           ├── how to set up, run the checks or send a change   CONTRIBUTING
+│           ├── a term of the project                            GLOSSARY
+│           └── a rule for how the work is done                  AGENTS
+└── A doc and something disagree
+    └── read the doc that owns the fact and the thing that disagrees with it
 ```
 
 Update only the docs an event affects.
@@ -107,9 +143,10 @@ What just happened?
 
 ## You have it when
 
-3 checks, and all must hold:
+4 checks, and all must hold:
 
 - A window that never loaded the skill knows from it where to start and how the work goes.
+- That window knows which doc to read before it changes anything.
 - Every line passes the placement test.
 - The legend of the 5 tags is in it.
 
@@ -150,5 +187,5 @@ What just happened?
 
 ## While you work
 
-<the rules and the two trees above>
+<the rules and the three trees above>
 ````

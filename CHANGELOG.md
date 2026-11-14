@@ -8,8 +8,11 @@
 
 ### Keeping the docs
 
-6 changes:
+7 changes:
 
+- `AGENTS.md` names the doc to read before each kind of change.
+  - Before: it said to read the doc that owns the change, and only the placement test in `SKILL.md` said which doc that was.
+  - After: a tree in `AGENTS.md` names the owner of each kind of change, so a window that never loaded the skill finds it.
 - `AGENTS.md` sends its handbook to `CONTRIBUTING.md` and links to it.
   - Before: every rule of how the work is done went into `AGENTS.md`, and one project's grew to 355 lines that every window loaded.
   - After: `CONTRIBUTING.md` holds how to run the checks and write a commit, and `AGENTS.md` keeps what an agent must know before it acts.
@@ -33,13 +36,16 @@
 
 - Every list of tagged lines uses one of two families of tags.
   - Before: four tags, and `[YES]` and `[NO]` said both what a thing is and what to do.
-  - After: `[YES]` and `[NO]` define, and `[MUST]`, `[NEVER]` and `[BETTER]` give rules.
+  - After: `[YES]` and `[NO]` define, and these give rules: `[MUST]` · `[NEVER]` · `[BETTER]`.
 - A condition that covers three lines or more in one list is drawn as a tree.
   - Before: each case was a `[WHEN]` line.
   - After: the cases nest in a tree, and the reader follows every branch that applies.
 - Docs follow a format of their own.
   - Before: a list had no count, and a heading had no mark above it.
-  - After: a list opens with its count, a `---` line stands above every heading after the first, and a bullet with a key reads `**Key**: One whole sentence.`.
+  - After:
+    - a list opens with its count.
+    - a `---` line stands above every heading after the first.
+    - a bullet with a key reads `**Key**: One whole sentence.`.
 - `AGENTS.md` has a guide of its own.
   - Before: it was the one doc with no guide, and its work rules sat in `SKILL.md`.
   - After: the AGENTS guide holds the work rules, and `SKILL.md` stays within its size limit.
