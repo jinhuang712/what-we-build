@@ -18,9 +18,9 @@
 
 ### [P2][IDEA] Watch the tag order in lists that agents write
 
-- description: In a trial with the new skill, Haiku 5.5 put a `[MUST]` after a `[NEVER]` in one list of project rules, while Sonnet 5.5 kept the order in all three docs.
+- description: In 2 of 2 trials with the new skill, Haiku 5.5 put a `[MUST]` after a `[NEVER]` in the list of work rules. After the AGENTS guide gained a rule to sort every list by tag, 1 of 1 run kept the order, and Sonnet 5.5 kept it in its 1 run without that rule.
 - created: 2026-11-15
-- found: two runs on a small tool, at 0.04 and 0.28 dollars
+- found: four runs on a small tool, at 0.03 to 0.28 dollars each
 
 ---
 

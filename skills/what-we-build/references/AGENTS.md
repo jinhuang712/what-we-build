@@ -17,9 +17,10 @@ AGENTS.md holds these 5 things and leaves out these 3:
 - [NO] how to set up, run the checks or send a change, which CONTRIBUTING holds.
 - [NO] a rule a test, a hook or a linter holds, since the check itself holds it.
 
-A writer follows 1 rule:
+A writer follows these 2 rules:
 
 - [MUST] open with the rule to read everything again after a compaction.
+- [MUST] sort every list of rules by tag, `[MUST]` then `[NEVER]` then `[BETTER]`, also when the project's own rules join the work rules.
 
 ---
 
