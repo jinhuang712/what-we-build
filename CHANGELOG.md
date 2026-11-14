@@ -6,6 +6,10 @@
 
 ---
 
+## 0.9.2 — 2026-11-15
+
+---
+
 ### Keeping the docs
 
 7 changes:
