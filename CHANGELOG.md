@@ -1,8 +1,14 @@
 # Changelog
 
+---
+
 ## Unreleased
 
+---
+
 ### Keeping the docs
+
+6 changes:
 
 - `AGENTS.md` sends its handbook to `CONTRIBUTING.md` and links to it.
   - Before: every rule of how the work is done went into `AGENTS.md`, and one project's grew to 355 lines that every window loaded.
@@ -19,20 +25,53 @@
   - Before: a spec could be drafted ahead of the code and guide it.
   - After: how a part not built yet will work is left to the session that builds it.
 
-### This repo's docs
-
-- The one issue in `TODO.md` moves to the new `ISSUES.md`, and CP2.9 delivers it.
-- That issue's idea of a hook moves to `TODO.md`, since an issue names no steps.
-
-## 0.9.1 — 2026-11-11
+---
 
 ### Writing a doc
 
+3 changes:
+
+- Every list of tagged lines uses one of two families of tags.
+  - Before: four tags, and `[YES]` and `[NO]` said both what a thing is and what to do.
+  - After: `[YES]` and `[NO]` define, and `[MUST]`, `[NEVER]` and `[BETTER]` give rules.
+- A condition that covers three lines or more in one list is drawn as a tree.
+  - Before: each case was a `[WHEN]` line.
+  - After: the cases nest in a tree, and the reader follows every branch that applies.
+- Docs follow a format of their own.
+  - Before: a list had no count, and a heading had no mark above it.
+  - After: a list opens with its count, a `---` line stands above every heading after the first, and a bullet with a key reads `**Key**: One whole sentence.`.
+
+---
+
+### This repo's docs
+
+3 changes:
+
+- The one issue in `TODO.md` moves to the new `ISSUES.md`, and CP2.9 delivers it.
+- That issue's idea of a hook moves to `TODO.md`, since an issue names no steps.
+- The docs of this repo take the new format, and `AGENTS.md` asks you once for the whole pass.
+
+---
+
+## 0.9.1 — 2026-11-11
+
+---
+
+### Writing a doc
+
+1 change:
+
 - The FEATURES guide offers five classes to weigh a requirement with, from must have to better not to have.
+
+---
 
 ## 0.9.0 — 2026-11-11
 
+---
+
 ### Keeping the docs
+
+2 changes:
 
 - A choice becomes a decision only when more than one part or feature rests on it.
   - Before: every fork with a reason got a file, and one project reached 102.
@@ -41,7 +80,11 @@
   - Before: it waited in `TODO.md` as a discussion and got talked through at once.
   - After: it sits in the plan with the how left open, and `TODO.md` keeps the questions that block a doc.
 
+---
+
 ### Working with the agent
+
+5 changes:
 
 - Each start pass reports how many bytes the doc set holds before and after it.
 - The agent reads each doc in full and never lets a script or a search stand in for it.
@@ -53,23 +96,37 @@
   - Before: the rule sat among the work rules, and compacted windows went on without it.
   - After: it is the first thing a window reads.
 
+---
+
 ### Writing a doc
+
+4 changes:
 
 - The GOALS guide draws how to pick the kind of a goal.
 - The agent writes no line only to fill a part of a skeleton, and leaves the part open.
 - A line that moves to a new place is checked again where it lands.
 - A sub-feature has no level below it, and its own cases go in its description.
 
+---
+
 ### This repo's docs
+
+4 changes:
 
 - PHILOSOPHY draws its arguments where they have a shape.
 - The decisions folder drops 22 decisions that miss the new bar.
 - The rule that a feature of the skill is done once the skill covers it moves to `AGENTS.md` as an exception.
 - Two pairs of decisions on one topic merge, so the folder keeps 32 decisions.
 
+---
+
 ## 0.8.0 — 2026-11-09
 
+---
+
 ### Working with the agent
+
+14 changes:
 
 - A tree says which docs each event updates, so the docs change when the work does.
   - Before: only finished work, decisions and open items had a set moment.
@@ -111,7 +168,11 @@
   - At the end it says what it left unchecked.
 - A folder with no git gets the suggestion of `git init` before the agent touches a doc.
 
+---
+
 ### Writing a doc
+
+4 changes:
 
 - A project with a command line must now have `CLI.md`.
   - Before: flags and exit codes had no doc of their own since 0.4.0.
@@ -124,13 +185,21 @@
   - Before: the comma rules pushed lists into chains such as "kind and label and weight".
   - After: the skill rules out such a chain.
 
+---
+
 ### Keeping the docs
+
+3 changes:
 
 - Once the work at hand is done and nothing is next, the agent goes through `TODO.md` with you.
 - A window reads the skill first only where the skill is installed.
 - A finished checkpoint stays in ROADMAP in full.
 
+---
+
 ### Goals and features
+
+9 changes:
 
 - A comparison may set a target and fail it.
   - Before: a comparison only showed where the project stood.
@@ -152,9 +221,15 @@
 - FEATURES may name the types a user meets, such as the public names of a library.
 - ` · ` may separate a list of names and never replaces commas in a sentence.
 
+---
+
 ## 0.7.0 — 2026-11-05
 
+---
+
 ### Working with the agent
+
+9 changes:
 
 - The skill is written for any agent that loads Agent Skills, and the install steps cover Claude Code.
 - When your agent reads another file such as `CLAUDE.md`, the agent makes that file load `AGENTS.md`.
@@ -170,7 +245,11 @@
   - Until you do, the agent keeps looking for the next line that breaks a rule.
   - When it finds none, it reads the doc again and shows you what it checked.
 
+---
+
 ### Writing a doc
+
+19 changes:
 
 - Before you see a doc, the agent checks it line by line against its guide and the wording rules.
   - It shows you what each check found as the proof that the doc is done.
@@ -212,9 +291,15 @@
 - A decision that a later one replaces in whole or in part says so under its date.
 - When a change moves a measured number, the agent measures it again and dates the new value.
 
+---
+
 ## 0.6.0 — 2026-11-03
 
+---
+
 ### Working with the agent
+
+5 changes:
 
 - `SKILL.md` is written in plain words with one point to a line.
 - The agent reads every doc it works on in full and never hands a doc to a subagent.
@@ -222,13 +307,21 @@
 - When a project's own rules disagree with a guide, the agent tells you instead of picking one.
 - The agent says when it thinks the talk is enough and you judge it together, instead of settling each point with lettered options.
 
+---
+
 ### Start
+
+3 changes:
 
 - The agent makes every window load `AGENTS.md`, and adds a `CLAUDE.md` with `@AGENTS.md` when your project has none.
 - The agent talks the rules for `AGENTS.md` through with you and never puts them all in at once.
 - On each start the agent shows you any part of a doc that its guide no longer asks for.
 
+---
+
 ### Doc guides
+
+13 changes:
 
 - Every guide and `SKILL.md` are written in tagged lines in the order `[YES]` `[NO]` `[MAYBE]` `[WHEN]`.
   - Before, a guide had lists such as *Owns* and *Push back on*.
@@ -256,16 +349,26 @@
 - TODO has three priorities from `P0` to `P2`, and an idea that may never happen is an `IDEA` at `P2`.
 - A TODO item's status is `OPEN` or `HALT` in place of open, in progress and blocked.
 
+---
+
 ## 0.5.0 — 2026-11-03
 
+---
+
 ### Install
+
+4 changes:
 
 - what-we-build installs as a personal skill, and the plugin is gone.
 - Before, you installed it with `claude plugin install` and typed `/what-we-build:what-we-build`.
 - Now you clone the repo, link its skill folder into `~/.claude/skills` and type `/what-we-build`.
 - To move over, uninstall the plugin and follow INSTALL.md.
 
+---
+
 ### Working with the agent
+
+25 changes:
 
 - The skill keeps a project's context over its whole life, not only while the first docs are written.
 - It starts from an idea, from running code with no docs or from messy docs.
@@ -294,7 +397,11 @@
 - Once other developers build on your project, the agent tells you it may need a wiki and leaves its form to you.
 - After a change the agent checks only the rules it touched, and it checks the goals only at a checkpoint or a release.
 
+---
+
 ### The doc set
+
+24 changes:
 
 - Every guide is rewritten, and SKILL.md is half as long.
 - New guides cover `specs/` and `specs/decisions/`, ARCHITECTURE and INSTALL.
@@ -321,7 +428,11 @@
 - ARCHITECTURE opens with a diagram of the whole.
 - CONTRIBUTING and RUNBOOK name a script instead of listing commands.
 
+---
+
 ### Goals and the roadmap
+
+9 changes:
 
 - GOALS holds only the effects the project must have, in six kinds that each have a section.
 - A commitment goes to DESIGNS and a rule for the work goes to AGENTS.md, not to GOALS.
@@ -333,7 +444,11 @@
 - A checkpoint ends with every goal that can run by then.
 - Status marks sit on a *Status* line and not in headings, so links stay stable.
 
+---
+
 ### Wording
+
+10 changes:
 
 - Explanation is a short paragraph, and separate points are a list with one sentence to a bullet.
 - A bullet holds at most one comma, and a paragraph is not held to a count.
@@ -346,9 +461,15 @@
 - The docs speak of the window and the project context instead of sessions and sittings.
 - The guides set no counts such as two or three stances.
 
+---
+
 ## 0.4.0 — 2026-10-18
 
+---
+
 ### Sessions
+
+22 changes:
 
 - `/what-we-build revisit` is removed.
   - The skill drafts a doc set and resumes it.
@@ -376,7 +497,11 @@
 - That point moves to ROADMAP.md once the roadmap is drafted.
 - When the user points out one wrong word or row, the agent re-reads the whole doc and fixes every place the idea appears.
 
+---
+
 ### Doc guides
+
+21 changes:
 
 - The guides teach instead of ordering: each rule gives its reason and no rule sets a count to meet.
   - The PHILOSOPHY guide is the first one rewritten this way.
@@ -444,7 +569,11 @@
   - A principle the code does not hold yet is still the design.
   - The gap is tracked in FEATURES, TODO or GOALS.
 
+---
+
 ### Wording
+
+4 changes:
 
 - The blank-line rule says what a missing blank line breaks.
 - Five rules are removed:
@@ -456,12 +585,20 @@
 - A long doc opens so the reader sees all of it: a TL;DR outline, or the few points it is built around.
 - A doc describes the project in its own terms, not as a version of another project.
 
+---
+
 ### Checks
+
+2 changes:
 
 - `blank_lines.py` and `check_links.py` are removed, so the skill is Markdown only.
 - The agent keeps links and blank lines right while it writes.
 
+---
+
 ### This repo's docs
+
+9 changes:
 
 - The README points to the roadmap for status, instead of a copy of the version and progress that had gone stale.
 - ROADMAP's question reads "When, and how far along?" in every doc as it does in SKILL.md.
@@ -474,11 +611,17 @@
   - It stays open until this repo's docs take the forms of 2026-10-17.
 - FEATURES.md lists the new conversation rules and doc forms.
 
+---
+
 ## 0.3.0 — 2026-10-13
 
 The second revisit of this repo found 33 conflicts between its docs and the skill. Each one got a cause, and the causes changed the skill.
 
+---
+
 ### Sessions
+
+4 changes:
 
 - When every doc is drafted, the skill asks whether you want to approve them or revisit them again.
   - Before, it offered to resume.
@@ -486,7 +629,11 @@ The second revisit of this repo found 33 conflicts between its docs and the skil
 - Goals measured during a revisit are measured by a reader who did not write the change.
 - The revisit audit looks for principles that pick no side.
 
+---
+
 ### Doc guides
+
+11 changes:
 
 - Each kind of doc has its own guide file, so a session reads only the guide for the doc it is working on.
 - Goals name the want they serve and where they were measured.
@@ -506,19 +653,29 @@ The second revisit of this repo found 33 conflicts between its docs and the skil
 - Every example in the guides is made up for the skill, or taken from this repo.
 - Optional skeleton sections are marked, and the others say "None yet" rather than disappear.
 
+---
+
 ### Wording
+
+3 changes:
 
 - A number in an illustrative scene may be invented.
 - A number that states a fact needs a source.
 - Claims about behavior such as a command name are checked or marked "not yet verified".
 
+---
+
 ### Checks
+
+1 change:
 
 - `blank_lines.py` stops before writing when a non-blank line would change, even when Python runs with `-O`.
 
+---
+
 ## 0.2.0 — 2026-10-13
 
-The first revisit of this repo with the skill itself. What it found changed the skill.
+The first revisit of this repo with the skill itself. What it found changed the skill, in 13 changes:
 
 - A session is a conversation, not a form.
   - The agent discusses, brainstorms or asks for a decision as the user needs.
@@ -545,9 +702,11 @@ The first revisit of this repo with the skill itself. What it found changed the 
   - It ends with a changelog entry.
 - The lessons from real sessions are phrased as the target behavior, each with the failure that taught it.
 
+---
+
 ## 0.1.0 — 2026-10-12
 
-The first release.
+The first release, with 4 changes:
 
 - `/what-we-build` drafts a new project's founding docs through a conversation, one decision at a time.
   - The founding docs are PROPOSAL · PHILOSOPHY · GOALS · FEATURES · DESIGNS · ROADMAP · README.

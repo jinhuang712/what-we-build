@@ -8,15 +8,21 @@
 
 what-we-build is an agent skill. It talks your project through with you and writes what you decide into a few docs, so every new window of your agent still knows it. Nothing goes into a doc before you agree it.
 
+---
+
 ## What it does
 
-- 💬 **Talks before it writes:** it discusses each doc with you and writes down only what you agree.
-- 🤔 **Pushes back:** it says why an idea is weak and keeps making its case until you decide.
-- ✅ **Proves each doc is done:** it checks every line against the doc's guide and shows you what it fixed and what it left unchecked.
-- 📍 **Starts from where you are:** an idea, running code or docs it did not write.
-- 🏠 **Gives every fact one home:** each doc answers one question.
-- 🧠 **Keeps the context while you work:** the agent reads the owning doc first and records each decision at once.
-- ⏯️ **Resumes where you stopped:** every agreed point is already in its doc and every open one in TODO.
+7 things it does:
+
+- 💬 **Talks before it writes**: It discusses each doc with you and writes down only what you agree.
+- 🤔 **Pushes back**: It says why an idea is weak and keeps making its case until you decide.
+- ✅ **Proves each doc is done**: It checks every line against the doc's guide and shows you what it fixed and what it left unchecked.
+- 📍 **Starts from where you are**: An idea, running code or docs it did not write.
+- 🏠 **Gives every fact one home**: Each doc answers one question.
+- 🧠 **Keeps the context while you work**: The agent reads the owning doc first and records each decision at once.
+- ⏯️ **Resumes where you stopped**: Every agreed point is already in its doc and every open one in TODO.
+
+---
 
 ## Install
 
@@ -26,12 +32,16 @@ git clone https://github.com/jinhuang712/what-we-build.git ~/dev/skills/what-we-
 
 How to update or remove it is in [INSTALL.md](INSTALL.md).
 
+---
+
 ## How to use
 
-- **Start:** type `/what-we-build` in your project folder and say what you want, such as "a CLI for my reading notes".
-- **The folder:** the agent reads it first, whether it is empty or holds code or old docs.
-- **The talk:** the agent goes through each doc with you one point at a time.
-- **The commit:** each doc is committed once you approve it.
+It takes 4 steps:
+
+- **Start**: Type `/what-we-build` in your project folder and say what you want, such as "a CLI for my reading notes".
+- **The folder**: The agent reads it first, whether it is empty or holds code or old docs.
+- **The talk**: The agent goes through each doc with you one point at a time.
+- **The commit**: Each doc is committed once you approve it.
 
 Afterwards the folder holds:
 
@@ -53,15 +63,19 @@ reading-notes/
     └── TODO.md       what is still open
 ```
 
+---
+
 ## Architecture
 
 ```text
 /what-we-build ──▶ SKILL.md ──▶ references/ ──▶ your docs
 ```
 
+---
+
 ## Docs
 
-This repo's docs were written with the skill, so each one is an example of its output.
+This repo's docs were written with the skill, so each one is an example of its output. There are 13:
 
 | Doc | Answers |
 |---|---|
@@ -79,9 +93,15 @@ This repo's docs were written with the skill, so each one is an example of its o
 | [INSTALL](INSTALL.md) | How do I install, update or remove it? |
 | [AGENTS](AGENTS.md) | What must a coding agent working here know? |
 
+---
+
 ## Known limits
 
+1 limit:
+
 - The wording rules are written for English docs.
+
+---
 
 ## License
 

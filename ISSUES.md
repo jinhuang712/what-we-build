@@ -1,5 +1,7 @@
 # Issues
 
+---
+
 ## Summary
 
 ```
@@ -7,6 +9,8 @@ Issues
 └── fix
     └── I1: A compacted window goes on without the reread
 ```
+
+---
 
 ## I1: A compacted window goes on without the reread
 

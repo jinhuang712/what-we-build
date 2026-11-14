@@ -11,8 +11,10 @@ F3: Getting the docs
 
 A project gets the docs it needs and no more, and the agent writes each one by its guide.
 
-- **Design:** [DESIGNS 1: A short core with detail beside it](../DESIGNS.md#1-a-short-core-with-detail-beside-it)
-- **Why:** [005: One guide file per kind of doc](../specs/decisions/005-one-guide-per-kind-of-doc.md)
+- **Design**: [DESIGNS 1: A short core with detail beside it](../DESIGNS.md#1-a-short-core-with-detail-beside-it)
+- **Why**: [005: One guide file per kind of doc](../specs/decisions/005-one-guide-per-kind-of-doc.md)
+
+---
 
 ## F3.1: The core docs
 
@@ -28,11 +30,13 @@ Most projects start with seven core docs, and each answers one question. The age
 | ROADMAP | When, and how far along? |
 | README | What is this, and how do I start? |
 
-- **Why:** [057: The agent picks the docs a project needs](../specs/decisions/057-the-agent-picks-the-docs.md)
+- **Why**: [057: The agent picks the docs a project needs](../specs/decisions/057-the-agent-picks-the-docs.md)
 
-**Stories:**
+**Stories** (1):
 
 - You get the core docs your project needs, so a small project carries no empty doc.
+
+---
 
 ## F3.2: Docs that join later
 
@@ -54,33 +58,35 @@ Four docs are recommended from the start, so a piece of work, a question, a chan
 | RUNBOOK | a service someone keeps running |
 | CLI | required with a command line a person or a program calls |
 
-- **Why:**
+- **Why**:
   - [053: A project with a command line must have CLI.md](../specs/decisions/053-a-project-with-a-command-line-must-have-cli-md.md)
   - [061: A handbook goes to CONTRIBUTING.md, and a rule a check holds stays in the check](../specs/decisions/061-a-handbook-goes-to-contributing-and-a-checked-rule-stays-in-its-check.md)
   - [062: Agreed work that adds no capability lives in ISSUES.md](../specs/decisions/062-agreed-work-that-adds-no-capability-lives-in-issues-md.md)
 
-**Stories:**
+**Stories** (2):
 
 - You add an optional doc only when the project needs it, so you keep no doc without a job.
 - You call a project from a script and find every command and exit code in one doc, so you need not read its code.
 
+---
+
 ## F3.3: A guide per doc
 
-Each kind of doc has a guide. The agent reads SKILL.md and every guide in full itself before it touches a doc and again after each compaction. When it says the skill asks for something, it quotes the line.
+Each kind of doc has a guide. The agent reads SKILL.md and every guide in full itself before it touches a doc and again after each compaction. When it says the skill asks for something, it quotes the line. It holds to 3 points:
 
-- **Something the guide rules out:** the agent names the doc that holds it.
-- **A rule you reject:** the agent writes the exception in `AGENTS.md` until you take it back.
-- **A form other than the skeleton:** only when you reject the skeleton.
+- **Something the guide rules out**: The agent names the doc that holds it.
+- **A rule you reject**: The agent writes the exception in `AGENTS.md` until you take it back.
+- **A form other than the skeleton**: Only when you reject the skeleton.
 
 | A guide holds | What it settles |
 |---|---|
-| tagged lines | what goes in and elsewhere and how to write it |
+| definition lines and rule lines | what the doc holds and leaves out, and how to write it |
 | what its core idea is and is not | where a model tends to blur the doc |
 | the docs its doc may link to | which links are allowed |
 | *You have it when* | what a finished doc gives the reader |
 | a skeleton | the form the doc starts from |
 
-- **Why:**
+- **Why**:
   - [034: The rules for a doc are hard and every guide is read at the start](../specs/decisions/034-hard-rules-and-every-guide-read.md)
   - [040: A rule holds unless the user rejects it](../specs/decisions/040-a-rule-holds-unless-the-user-rejects-it.md)
   - [044: Every feature sits in the tree](../specs/decisions/044-every-feature-sits-in-the-tree.md)
@@ -89,10 +95,12 @@ Each kind of doc has a guide. The agent reads SKILL.md and every guide in full i
   - [058: A decision needs a fork that more than one part rests on, and each start pass reports the doc set's bytes](../specs/decisions/058-a-decision-reaches-beyond-one-part-and-a-pass-reports-bytes.md)
   - [063: The docs say what the work is, and the session that does it decides how](../specs/decisions/063-the-docs-say-what-the-work-is-and-the-session-that-does-it-decides-how.md)
 
-**Stories:**
+**Stories** (2):
 
 - The agent reads every guide before it touches a doc, so each doc holds only what it owns.
 - You ask why a doc must look a certain way and get the line that says so.
+
+---
 
 ## F3.4: A default layout
 
@@ -108,15 +116,17 @@ You choose where the docs live, and each doc keeps its name wherever it sits. Yo
     └── evidence/             the files that issues and TODO items point to
 ```
 
-- **Why:** [020: The reasons sit at the root, and the plan sits in plan/](../specs/decisions/020-reasons-at-the-root-plans-in-plan.md)
+- **Why**: [020: The reasons sit at the root, and the plan sits in plan/](../specs/decisions/020-reasons-at-the-root-plans-in-plan.md)
 
-**Stories:**
+**Stories** (1):
 
 - You keep the default layout or choose your own, and each doc keeps its name wherever it sits.
 
+---
+
 ## F3.5: Wording rules
 
-The docs come out in plain and precise English, so a reader finds a fact fast and understands it the first time. The same rules hold in every doc.
+The docs come out in plain and precise English, so a reader finds a fact fast and understands it the first time. The same 14 rules hold in every doc.
 
 | What | How it is written |
 |---|---|
@@ -130,12 +140,16 @@ The docs come out in plain and precise English, so a reader finds a fact fast an
 | a date | `YYYY-MM-DD` |
 | a status | the same marks in every doc |
 | code | a script named in place of pasted code |
+| a list | a count before it |
+| a heading | a `---` line above it, from the second on |
+| a sentence | whole, with its subject and its verb |
+| a tag | one of 5 in two families, a definition or a rule |
 
-- **Why:**
+- **Why**:
   - [013: The comma rule holds for bullets, and PHILOSOPHY argues in prose with any structure](../specs/decisions/013-the-comma-rule-holds-for-bullets.md)
   - [042: An ID follows the structure](../specs/decisions/042-an-id-follows-the-structure.md)
   - [047: A list in a bullet keeps middots after a colon or moves to sub-bullets](../specs/decisions/047-a-list-in-a-bullet-keeps-middots-or-sub-bullets.md)
 
-**Stories:**
+**Stories** (1):
 
 - A reader finds a fact on the first read, because every doc uses the same plain wording.
