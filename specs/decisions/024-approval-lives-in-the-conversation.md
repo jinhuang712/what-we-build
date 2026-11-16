@@ -8,7 +8,7 @@ A commit once meant approval, so an uncommitted change was a draft and a resume 
 
 ## The choice
 
-The user approves in the conversation, and a commit only saves what was approved. A point still open goes to `TODO.md` as a `DISCUSSION`. Git keeps each doc's history for the drift report.
+The user approves in the conversation, and a commit is no mark of approval. A point still open goes to `TODO.md` as a `DISCUSSION`. Git keeps each doc's history for the drift report.
 
 ## Not chosen
 

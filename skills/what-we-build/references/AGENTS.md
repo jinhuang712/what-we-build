@@ -6,13 +6,14 @@ AGENTS.md is what every new window reads before it works. It holds what an agent
 
 ## What is it
 
-AGENTS.md holds these 5 things and leaves out these 3:
+AGENTS.md holds these 6 things and leaves out these 3:
 
 - [YES] the rule to read everything again after a compaction.
 - [YES] a read order.
 - [YES] a layout.
 - [YES] the legend of the 5 tags.
 - [YES] the work rules, which *While you work* below gives.
+- [YES] the way the user and the agent work, when the user stated one.
 - [NO] what the code already shows.
 - [NO] the handbook, which CONTRIBUTING holds: how to set up · run the checks · send a change.
 - [NO] a rule that a check holds, since the check itself holds it.
@@ -188,4 +189,10 @@ What just happened?
 ## While you work
 
 <the rules and the three trees above>
+
+---
+
+## How we work
+
+<the way the user stated: who settles what and when the user sees a change. Leave the section out when the user stated none>
 ````

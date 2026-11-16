@@ -35,7 +35,7 @@ what-we-build is a skill: Markdown instructions that a coding agent reads. The a
 
 ## The core
 
-It holds what the agent always needs: how the talk runs, the doc set and the rules every doc follows.
+It holds what the agent always needs: what a start does, the doc set and the rules every doc follows.
 
 - **Lives in**: [skills/what-we-build/](../skills/what-we-build/)
 

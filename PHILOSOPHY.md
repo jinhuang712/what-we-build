@@ -66,7 +66,7 @@ writes                  │    acts on it
 the user confirms ──────┘
 ```
 
-Text counts as part of the context only once the user confirms it.
+Text counts as part of the context only once the user confirms it. One user confirms every line, and another confirms the direction and reads a report of the rest.
 
 If one link is missing, the others do not help. A doc in the right place is no use to an agent that does not know to read it before it acts. Most of the failures above are failures of reading: the doc was there, and nobody went to it. So the skill fixes the places, gives every doc a known shape, and tells the agent where to start.
 
@@ -86,6 +86,43 @@ a model busy with a task meets a rule
 ```
 
 The runs that shaped this skill skipped every rule that left room until the user stepped in. So a rule says what the work must be and leaves how to do it to the model.
+
+---
+
+## What comes first?
+
+**The direction. A detail follows from it, and a detail that comes too early is wrong however well it is made.**
+
+The direction is what the project wants, the stances it takes and what it refuses to become. A detail is everything worked out under it.
+
+```
+something is wrong
+├── a detail         one piece of work is done again
+└── the direction    every detail under it is wrong
+```
+
+An agent goes for the detail, since a detail is what it can write at once. Asked to discuss a design, one agent started to write files, and the user had to stop it. So the docs run from the direction down. The proposal comes first, and each detail links up to the direction it follows. A user who is tired or busy still gives the direction, since nobody else can work it out for them.
+
+---
+
+## What does the skill fix?
+
+**The frame, and never the way of working inside it.**
+
+The frame is what each doc holds, how it is written and how the docs link. How the user and the agent work inside it is another matter: who settles what, when the user sees a change and what comes first. Each repo, each session and each user works another way. One user settles every line, and another gives the direction and leaves the rest to the agent.
+
+A skill that fixes one way of working fits one user. This skill held such rules, and in a run on a plugin on 2026-11-17 the user rejected four of them in one day. The worst case is a user who must read every line of every change, since their attention then goes to the details and the direction gets what is left.
+
+With the frame in place, no way of working drifts far:
+
+```
+whatever the way of working
+├── each fact has one home          a change is made in one place
+├── each detail links up            it is read against its direction
+└── each status needs a check       nobody builds on a claim
+```
+
+So the skill fixes the docs with hard rules and sets no gate between the user and the agent. A way of working the user stated goes where every new window reads it.
 
 ---
 

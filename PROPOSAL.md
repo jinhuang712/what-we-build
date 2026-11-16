@@ -10,7 +10,7 @@ You build a project with a coding agent over many weeks. On day one you agree on
 
 Nothing was built badly. The context was lost: what you decided and why.
 
-what-we-build keeps that context in docs, made with you through discussion. Each doc answers one question, so every fact has one home. Nothing is written down before you agree.
+what-we-build keeps that context in docs, made with you through discussion. Each doc answers one question, so every fact has one home. The docs are the frame of the work, and how you work inside it stays yours.
 
 ---
 
@@ -116,6 +116,16 @@ Four runs wrote docs with a guide at hand, and 3 things went wrong:
 
 ---
 
+#### A gate at every change
+
+The skill told the agent to show every change and to settle nothing alone. In a run on a plugin on 2026-11-17 the user rejected four such rules in one day and wrote their own way in their place:
+
+> The user gives the direction, and the agent settles the details and reports afterwards.
+
+A user who reads every line has no attention left for the direction.
+
+---
+
 #### Work from git alone
 
 An agent in a new window read the file tree and the log. They said what changed and not why. It continued the last change with no way to know whether it was right.
@@ -147,14 +157,15 @@ Each doc answers one question, such as why the project was started or what is st
 
 ## What we want
 
-6 wants:
+7 wants:
 
+- **Direction before detail**: The docs run from why to when, and each detail links up to the direction it follows.
 - **One home for every fact**: Each doc answers one question, and a placement test places each new fact.
 - **Context that outlives the window**: What is decided goes into a doc at once.
 - **Docs a person can read**: Each doc follows its guide and is re-read in full before any edit.
 - **An agent that reads before it works**: The project's `AGENTS.md` names the read order.
 - **Goals that can be checked**: Each goal has a check, and a number nobody knows yet stays open.
-- **The user decides**: Nothing is committed before the user approves it.
+- **A way of working that is yours**: The skill fixes the docs and leaves who settles what to you.
 
 ---
 
@@ -176,9 +187,10 @@ It is for developers who build a project with a coding agent over many weeks and
 
 ## Risks
 
-5 risks:
+6 risks:
 
-- **The user wants the docs and not the talk**: The skill writes each point into its doc as soon as it is agreed, and every choice comes with a recommendation.
+- **The user wants the docs and not the talk**: The skill writes each point into its doc as soon as it is settled, and every choice comes with a recommendation.
+- **The agent settles what the user would not accept**: The agent tells the user what it settled on its own, and each detail links up to its direction.
 - **Too many docs for a small project**: The agent picks the docs a project needs, and the user decides.
 - **The skill itself grows too long**: `SKILL.md` has a size limit and the detail lives in the guides.
 - **The docs fall behind the work**: The agent updates the owning doc in the change that does the work.

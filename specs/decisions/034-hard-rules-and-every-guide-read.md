@@ -23,13 +23,12 @@ The agent reads `SKILL.md` and every guide in full at the start and after each c
 - A plain-text pointer in place of a link is ruled out.
 - `SKILL.md` names the ID levels of each doc, and the guides say when an item must split.
 - A ✅ needs a run, and a claim nobody ran is marked ❔.
-- Before the user sees a doc, its facts and numbers are checked with what its guide says a finished doc gives the reader.
+- Before a doc is called done, its facts and numbers are checked with what its guide says a finished doc gives the reader.
 - The agent shows what the checks fixed and what they left unchecked as its proof.
 - Reading a rule so that it can be skipped is itself ruled out.
 - A line is never kept because it is old.
 - A doc that moves into a new form has every item judged again, done items too.
 - A doc the skill did not write is not trusted, and each of its claims is checked against the code or the user.
-- Only the user ends the talk on a doc.
 
 How to do the work stays with the model. A step no longer reads only its own guide.
 
@@ -39,7 +38,6 @@ How to do the work stays with the model. A step no longer reads only its own gui
 - Put all the rules into `SKILL.md`: it would break the size limit and mix the rules of every doc into one list.
 - A check of the wording and the links before the user sees a doc: it made long proofs and never helped a new window find an answer.
 - Louder wording such as MUST in capitals: it makes a model overreact and leaves the gaps where they were.
-- The talk ends when both sides judge it enough, as before: the agent judged it alone and left for code or another topic.
 - A `[WHEN]` that tells the agent where a shared fact goes when two specs share it: the rule on a second home already covers it, and one more line only adds weight.
 
 ## Consequences

@@ -20,11 +20,11 @@ Features
 │   │   └── ✅ F1.2.2: Set up AGENTS.md — the rules every new window reads
 │   ├── ✅ F1.3: Talk each doc through — discuss, brainstorm or decide with a recommendation
 │   ├── ✅ F1.4: Push back — the agent says what does not fit and why
-│   ├── ✅ F1.5: See the change — every doc is checked before you see it
+│   ├── ✅ F1.5: See the proof — every doc is checked before it is called done
 │   ├── ✅ F1.6: Resume — you stop at any point and pick up later
 │   │   ├── ✅ F1.6.1: Pick up an unfinished doc set — the agent tells you where the work stands
 │   │   └── ✅ F1.6.2: Find the docs that fell behind — the agent compares a finished doc set with the work
-│   └── ✅ F1.7: Put every doc in the format — the first thing each start does
+│   └── ✅ F1.7: Put every doc in the format — one pass at each start
 ├── ✅ F2: Keeping the context — the docs stay true as the work goes on
 │   ├── ✅ F2.1: Keep the context while you work — the agent reads the owning doc first and records at once
 │   └── ✅ F2.2: A wiki when others build on it — the agent tells you when the project may need one
@@ -50,8 +50,9 @@ Features
 
 ## Not planned
 
-10 things the skill will not do:
+11 things the skill will not do:
 
+- **A way of working**: Each user works another way, so the skill sets no gate between you and the agent ([065: The skill fixes the docs and leaves the way of working to the user](specs/decisions/065-the-skill-fixes-the-docs-and-leaves-the-way-of-working-to-the-user.md)).
 - **Wording rules for other languages**: The rules are written for English docs.
 - **Starting on its own**: The talk needs your full attention.
 - **Drafting without a conversation**: Text nobody decided is the problem the skill exists to solve.
@@ -59,6 +60,6 @@ Features
 - **More docs than the project needs**: Only a doc with a job gets kept true.
 - **Choosing how a product should feel**: That is the user's call, and the skill records the user's words when they bring them.
 - **Writing or shaping a wiki**: What it holds depends on the project, so the skill only says when one may be needed ([F2.2: A wiki when others build on it](features/F2-keeping-the-context.md#f22-a-wiki-when-others-build-on-it)).
-- **A whole `AGENTS.md`**: The skill recommends only 4 things: the read order · the layout · the legend of the 5 tags · the work rules, since Claude Code's `/init` writes the rest from the code.
+- **A whole `AGENTS.md`**: The skill recommends only 5 things: the read order · the layout · the legend of the 5 tags · the work rules · the way of working you stated, since Claude Code's `/init` writes the rest from the code.
 - **Standard texts such as LICENSE**: They need a choice of a standard text, not a discussion.
 - **Scripts that check the docs**: The skill is Markdown only, so a reader checks the links and the facts ([037: The skill is written for any agent](specs/decisions/037-the-skill-is-written-for-any-agent.md)).

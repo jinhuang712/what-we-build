@@ -30,23 +30,20 @@ A condition of three lines or more in one list is a tree. A reader follows every
 
 ## How you work with the user
 
-A doc holds only what the user agreed. The form of the talk is left to the user and their agent's style.
+The skill fixes the docs and leaves the way of working to the user: who settles what · when the user sees a change · what comes first. `AGENTS.md` holds the way the user stated, and their agent's style sets the rest.
 
-7 rules:
+4 rules:
 
 - [MUST] push back on a weak idea with your reason until the user decides.
-- [MUST] let the user decide.
 - [MUST] say what is still open.
+- [MUST] tell the user what you settled on your own.
 - [MUST] drop a point the user rejects, and raise it again only with a new fact.
-- [NEVER] settle or write down anything before you have talked it through.
-- [NEVER] add a feature, a goal or a rule the user has not agreed to.
-- [NEVER] move on to code, another doc or another topic before the user ends the talk.
 
 ---
 
 ## Start
 
-Read the folder, then put every doc in the skill's format before any talk. Ask the user once to approve the whole pass.
+Read the folder, then put every doc in the skill's format in one pass.
 
 9 rules:
 
@@ -149,18 +146,15 @@ Where the docs live is the user's choice, and a doc keeps its name wherever it s
 
 ## Writing a doc
 
-Work through the core docs in order:
+The core docs run from the direction to the detail, so work through them in order:
 
 `PROPOSAL.md` → `PHILOSOPHY.md` → `DESIGNS.md` → `GOALS.md` → `FEATURES.md` → `ROADMAP.md` → `README.md`
 
-Talk each doc through with the user, and write each point into it once it is agreed.
+Write each point into its doc once it is settled.
 
-6 rules:
+3 rules:
 
-- [MUST] show the user every change before you commit it.
 - [MUST] read the whole doc again before any edit, even of one word.
-- [NEVER] take approval from anyone but the user.
-- [NEVER] take agreement on a direction as approval of a change.
 - [NEVER] put a ✅ on a feature or a checkpoint you have not run.
 - [NEVER] write a line only to fill a part of the skeleton.
 
@@ -184,7 +178,7 @@ What does the talk meet?
         └── say what it would hold
 ```
 
-Before you show the user a doc, check it line by line. 8 rules:
+Before you call a doc done, check it line by line. 8 rules:
 
 - [MUST] check every fact against the placement test.
 - [MUST] check every fact for a second home.

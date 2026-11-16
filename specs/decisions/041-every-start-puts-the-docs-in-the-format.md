@@ -8,7 +8,7 @@ A rule told the agent not to move old docs into the new format before a talk, si
 
 ## The choice
 
-Every start first puts every doc in the skill's format, on the agent's own and with no condition. The pass judges each item again and rebuilds any structure that breaks its guide. It adds no new fact or point and raises no design topic. What only the user can give goes to `TODO.md` as a `DISCUSSION`. The pass ends with the proof for each doc and the list of open topics, and the talk starts after it.
+Every start puts every doc in the skill's format, on the agent's own and with no condition. The pass judges each item again and rebuilds any structure that breaks its guide. It adds no new fact or point and raises no design topic. What only the user can give goes to `TODO.md` as a `DISCUSSION`. The pass ends with the proof for each doc and the list of open topics.
 
 This replaces the rule against moving old docs before a talk.
 
@@ -20,4 +20,4 @@ This replaces the rule against moving old docs before a talk.
 
 ## Consequences
 
-Every start costs a pass over the whole doc set. The agent changes docs before the user has seen them, so git must be in place and a commit waits for the user. An old risk may return: a pass can look finished while nothing was truly judged. A run on a real project must test this.
+Every start costs a pass over the whole doc set. The agent changes docs before the user has seen them, so git must be in place. An old risk may return: a pass can look finished while nothing was truly judged. A run on a real project must test this.

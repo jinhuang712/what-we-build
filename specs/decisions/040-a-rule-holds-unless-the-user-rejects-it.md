@@ -20,4 +20,4 @@ The agent follows the skill strictly until the user rejects a rule. It never ask
 
 ## Consequences
 
-The user answers fewer questions, and only an explicit rejection changes the agent's course. A bad rule surfaces only when the user meets it. New content and commits still need the user's approval.
+The user answers fewer questions, and only an explicit rejection changes the agent's course. A bad rule surfaces only when the user meets it.

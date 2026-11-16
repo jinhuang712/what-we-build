@@ -2,7 +2,7 @@
 
 The README is the front door. A visitor reads it in about thirty seconds to decide whether the project is for them. Then they read it to start using it. It summarizes the other docs at pitch level and points to them.
 
-It comes last, because it sums up the approved docs.
+It comes last, because it sums up the docs before it.
 
 ---
 

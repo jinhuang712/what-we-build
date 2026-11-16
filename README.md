@@ -6,7 +6,7 @@
 
 > Keep a project's context in docs.
 
-what-we-build is an agent skill. It talks your project through with you and writes what you decide into a few docs, so every new window of your agent still knows it. Nothing goes into a doc before you agree it.
+what-we-build is an agent skill. It talks your project through with you and writes what you decide into a few docs, so every new window of your agent still knows it. The docs are the frame of the work, and how you work inside it stays yours.
 
 ---
 
@@ -14,13 +14,13 @@ what-we-build is an agent skill. It talks your project through with you and writ
 
 7 things it does:
 
-- 💬 **Talks before it writes**: It discusses each doc with you and writes down only what you agree.
+- 🧭 **Starts from the direction**: The docs run from why to when, and how deep you go into the details is yours.
 - 🤔 **Pushes back**: It says why an idea is weak and keeps making its case until you decide.
 - ✅ **Proves each doc is done**: It checks every line against the doc's guide and shows you what it fixed and what it left unchecked.
 - 📍 **Starts from where you are**: An idea, running code or docs it did not write.
 - 🏠 **Gives every fact one home**: Each doc answers one question.
 - 🧠 **Keeps the context while you work**: The agent reads the owning doc first and records each decision at once.
-- ⏯️ **Resumes where you stopped**: Every agreed point is already in its doc and every open one in TODO.
+- ⏯️ **Resumes where you stopped**: Every settled point is already in its doc and every open one in TODO.
 
 ---
 
@@ -40,8 +40,8 @@ It takes 4 steps:
 
 - **Start**: Type `/what-we-build` in your project folder and say what you want, such as "a CLI for my reading notes".
 - **The folder**: The agent reads it first, whether it is empty or holds code or old docs.
-- **The talk**: The agent goes through each doc with you one point at a time.
-- **The commit**: Each doc is committed once you approve it.
+- **The talk**: The agent goes through the docs with you from the direction down.
+- **The proof**: The agent shows what its checks fixed and left unchecked in each doc.
 
 Afterwards the folder holds:
 

@@ -6,6 +6,38 @@
 
 ---
 
+### Working with the agent
+
+5 changes:
+
+- The skill fixes the docs and sets no way of working.
+  - Before: it told the agent to show you every change before a commit, to settle nothing before a talk and to stay on a doc until you ended the talk.
+  - After: who settles what and when you see a change are yours, and the rules for what a doc holds stay as they were.
+- `AGENTS.md` holds the way of working you stated, so every new window reads it.
+- The agent tells you what it settled on its own.
+- The start pass no longer waits for your approval.
+  - Before: it ran before any talk and asked once for the whole pass.
+  - After: it runs at each start, and whether a change waits for your approval is your way of working.
+- The agent checks a doc before it calls the doc done.
+  - Before: the check came before you saw the doc.
+  - After: it comes with every doc, whether you look at the doc then or later.
+
+---
+
+### This repo's docs
+
+6 changes:
+
+- PHILOSOPHY gains two stances: the direction comes first, and the skill fixes the frame and never the way of working.
+- PROPOSAL names a gate at every change as a pain and an agent that settles what you would not accept as a risk.
+- `AGENTS.md` of this repo says how the work goes here: the user gives the direction and the agent settles the details.
+- Five older decisions lose the lines that named a gate.
+- The run-quality benchmark checks that the agent told the user what it settled on its own.
+  - Before: it checked that nothing went into a doc before it was agreed and nothing was committed before it was approved.
+- The feature *See the change* is now *See the proof*, and a link from outside to the old heading no longer lands.
+
+---
+
 ## 0.9.2 — 2026-11-15
 
 ---

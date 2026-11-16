@@ -73,7 +73,7 @@ A new project's core docs come out of the talk with the skill, in 2 steps:
 - [F1.2: Agree the doc set](features/F1-writing-the-docs-with-you.md#f12-agree-the-doc-set)
 - [F1.3: Talk each doc through](features/F1-writing-the-docs-with-you.md#f13-talk-each-doc-through)
 - [F1.4: Push back](features/F1-writing-the-docs-with-you.md#f14-push-back)
-- [F1.5: See the change](features/F1-writing-the-docs-with-you.md#f15-see-the-change)
+- [F1.5: See the proof](features/F1-writing-the-docs-with-you.md#f15-see-the-proof)
 - [F1.7: Put every doc in the format](features/F1-writing-the-docs-with-you.md#f17-put-every-doc-in-the-format)
 
 **Exit criteria** (2):

@@ -179,7 +179,13 @@ What just happened?
 - [MUST] get the user's approval once for the whole pass, before it lands on the branch it was forked from.
 - [NEVER] use a script that checks the links and the facts in the docs, since a reader does.
 - [NEVER] ask for approval file by file or commit by commit.
-- [NEVER] settle an outcome before you have discussed it with the user and looked at what exists together.
+- [NEVER] settle a direction before you have discussed it with the user and looked at what exists together.
+
+---
+
+## How we work
+
+The user gives the direction, and the agent settles the details and reports afterwards. A direction is a new want, a new stance or a thing the skill refuses to become.
 
 ---
 

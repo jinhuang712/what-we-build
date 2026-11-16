@@ -13,7 +13,7 @@ what-we-build is designed around 4 guidelines:
 
 ## 1. A short core with detail beside it
 
-The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in full each time the skill starts and after each compaction. A guide left for a step to point to was never read in the runs before 2026-11-04. [SKILL.md](skills/what-we-build/SKILL.md) still holds only what the agent always needs and stays within a size limit, so the detail sits in the guides. The cost is the whole skill read at every start, about 81000 bytes on 2026-11-15.
+The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in full each time the skill starts and after each compaction. A guide left for a step to point to was never read in the runs before 2026-11-04. [SKILL.md](skills/what-we-build/SKILL.md) still holds only what the agent always needs and stays within a size limit, so the detail sits in the guides. The cost is the whole skill read at every start, about 81000 bytes on 2026-11-17.
 
 **Ask**: is this needed for every doc, or only for one?
 
@@ -30,7 +30,7 @@ The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in ful
 
 ## 2. The docs are the state
 
-Each point goes into its doc as soon as the user agrees it, and a point still open goes to `TODO.md`. So the docs hold everything decided, and neither a mark nor a separate file records where the work stopped. Git keeps each doc's history, which shows what changed in the project after a doc was last touched. The cost is that a doc can stand half written while its open points wait in `TODO.md`.
+Each point goes into its doc as soon as it is settled, and a point still open goes to `TODO.md`. So the docs hold everything decided, and neither a mark nor a separate file records where the work stopped. Git keeps each doc's history, which shows what changed in the project after a doc was last touched. The cost is that a doc can stand half written while its open points wait in `TODO.md`.
 
 **Ask**: does this need a file other than the docs to remember it?
 
@@ -53,7 +53,7 @@ An example comes from this repo or from the stable ideas of a well-known tool, s
 
 ## 4. Hard rules for the doc, the method left to the model
 
-A guide says what a doc must and must not be, in rules that leave no way around them. A rule that leaves room is read as a choice, and an agent busy with a task takes the shorter way. In the runs before 2026-11-04 the agents skipped such rules until the user stepped in. How to do the work stays with the model, because a model told every step stops using its judgment. One run followed a guide's "table: pain → what the project does" to the letter, and the user rejected the tables. The cost is a longer list of `[NEVER]` lines in each guide.
+A guide says what a doc must and must not be, in rules that leave no way around them. A rule that leaves room is read as a choice, and an agent busy with a task takes the shorter way. In the runs before 2026-11-04 the agents skipped such rules until the user stepped in. How to do the work stays with the model, because a model told every step stops using its judgment. One run followed a guide's "table: pain → what the project does" to the letter, and the user rejected the tables. How the user and the agent work together stays with the user, since each user works another way. The cost is a longer list of `[NEVER]` lines in each guide.
 
 **Ask**: does this fix what the doc must be, or does it teach the model a method?
 
@@ -62,3 +62,4 @@ A guide says what a doc must and must not be, in rules that leave no way around 
   - [064: Definitions and rules carry their own tags, and a condition is drawn as a tree](specs/decisions/064-definitions-and-rules-carry-their-own-tags-and-a-condition-is-drawn-as-a-tree.md)
   - [031: The skill leaves the form of the talk open](specs/decisions/031-the-skill-leaves-the-form-of-the-talk-open.md)
   - [034: The rules for a doc are hard and every guide is read at the start](specs/decisions/034-hard-rules-and-every-guide-read.md)
+  - [065: The skill fixes the docs and leaves the way of working to the user](specs/decisions/065-the-skill-fixes-the-docs-and-leaves-the-way-of-working-to-the-user.md)
