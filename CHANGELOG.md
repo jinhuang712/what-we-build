@@ -6,6 +6,10 @@
 
 ---
 
+## 0.9.3 — 2026-11-17
+
+---
+
 ### Working with the agent
 
 5 changes:
