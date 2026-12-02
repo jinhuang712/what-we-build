@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 This skill keeps a project's context in docs, so it outlives every window. Each doc answers one question, which gives every fact one home.
 
-**Read again after a compaction.** When the window is new or was compacted, read this skill and every guide in full if it is installed, then every doc in the read order, before anything else. A compacted window has lost what was decided, and only the docs still hold it.
+**Read again after a compaction.** When the window is new or was compacted, read `AGENTS.md` and the docs of the read order the task needs before anything else, and this skill and every guide in full before you write or restructure a doc. A compacted window has lost what was decided, and only the docs still hold it.
 
 ---
 
@@ -92,7 +92,7 @@ Every doc has a guide. The guide says what the doc holds and how to write it.
 9 rules:
 
 - [MUST] follow this skill strictly unless the user rejects a rule.
-- [MUST] read this file and every guide in full before you touch any doc.
+- [MUST] read this file and every guide in full before you write or restructure a doc.
 - [MUST] start from the guide's skeleton.
 - [MUST] quote the line whenever you say the skill asks for something.
 - [MUST] tell the user when the project's rules disagree with a guide, and let them decide.
@@ -154,7 +154,7 @@ Write each point into its doc once it is settled.
 
 3 rules:
 
-- [MUST] read the whole doc again before any edit, even of one word.
+- [MUST] read the whole doc again before you write or restructure it, and its outline and the section you change before a small edit.
 - [NEVER] put a ✅ on a feature or a checkpoint you have not run.
 - [NEVER] write a line only to fill a part of the skeleton.
 

@@ -8,7 +8,7 @@ AGENTS.md is what every new window reads before it works. It holds what an agent
 
 AGENTS.md holds these 6 things and leaves out these 3:
 
-- [YES] the rule to read everything again after a compaction.
+- [YES] the rule for what to read again after a compaction.
 - [YES] a read order.
 - [YES] a layout.
 - [YES] the legend of the 5 tags.
@@ -20,7 +20,7 @@ AGENTS.md holds these 6 things and leaves out these 3:
 
 A writer follows these 2 rules:
 
-- [MUST] open with the rule to read everything again after a compaction.
+- [MUST] open with the rule for what to read again after a compaction.
 - [MUST] sort every list of rules by tag: `[MUST]` · `[NEVER]` · `[BETTER]`, also when the project's own rules join the work rules.
 
 ---
@@ -29,12 +29,14 @@ A writer follows these 2 rules:
 
 These rules go in the project's `AGENTS.md`, so they reach a window that never loads this skill. The file carries the legend of the 5 tags too.
 
-5 rules:
+7 rules:
 
 - [MUST] follow these rules strictly unless the user rejects one.
-- [MUST] read every doc you work on in full.
+- [MUST] read a doc in full before you write or restructure it.
+- [MUST] read a doc's outline and the section you change before a small edit such as a mark or one item.
+- [MUST] update ROADMAP in the same change whenever work is agreed, starts or lands.
 - [NEVER] give a doc to a subagent to read or write.
-- [NEVER] use a script or a search in place of reading a doc in full.
+- [NEVER] use a script or a search in place of reading what you change.
 - [NEVER] check the goals for a small change.
 
 Work meets 14 cases. Follow every branch that applies, since several can hold at once:
@@ -80,7 +82,7 @@ Read only the docs the work needs.
 ```
 What do you read?
 ├── Your window is new or was compacted
-│   └── read again as the rule at the top says, then every doc in the read order
+│   └── read again as the rule at the top says
 ├── You need to know where things stand
 │   └── scan ROADMAP · ISSUES · TODO · GOALS
 ├── You are about to change something
@@ -160,7 +162,7 @@ What just happened?
 
 <what this file is for, in a line>
 
-**Read again after a compaction.** <read the skill and every guide in full if it is installed, then every doc in the read order, before anything else>
+**Read again after a compaction.** <read this file and the docs of the read order the task needs before anything else, and the skill and every guide in full before you write or restructure a doc, if it is installed>
 
 ---
 

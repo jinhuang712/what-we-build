@@ -6,6 +6,24 @@
 
 ---
 
+## 0.9.4 — 2026-12-03
+
+---
+
+### Reading the docs
+
+3 changes:
+
+- A doc is read as far as the change needs.
+  - Before: the agent read the skill, every guide and each doc it touched in full even for one status mark.
+  - After: writing or restructuring a doc reads all of them, and a small edit reads the doc's outline and the section it changes.
+- A new or compacted window reads `AGENTS.md` and the docs of the read order the task needs.
+  - Before: it read the skill, every guide and every doc of the read order.
+  - After: the skill and the guides wait until the agent writes a doc.
+- A rule of its own updates ROADMAP in the same change whenever work is agreed, starts or lands.
+
+---
+
 ## 0.9.3 — 2026-11-17
 
 ---

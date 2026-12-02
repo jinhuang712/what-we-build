@@ -89,11 +89,12 @@ A new project's core docs come out of the talk with the skill, in 2 steps:
 
 **Status**: ⬜
 
-The docs carry the work of the new project across windows, in 3 steps:
+The docs carry the work of the new project across windows, in 4 steps:
 
 - Compact a window on the new project and ask the agent for the task and the latest decisions.
 - Resume the new project in a later window.
 - Have a reader who did not write the docs read them against the work.
+- Measure the share of the window that goes to reading docs, against the 55% a run met before [066: A doc is read as far as the change needs](specs/decisions/066-a-doc-is-read-as-far-as-the-change-needs.md).
 
 **Delivers** (4):
 

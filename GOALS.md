@@ -200,13 +200,13 @@ C1 = prompts with a lead above 0 / 3, with the mean lead
 
 **How**: estimate the tokens of the body as its bytes divided by 3. A token of English text holds more than 3 bytes, so the estimate errs high.
 
-**Status**: ✅ about 4630 tokens from 13885 bytes on 2026-11-17.
+**Status**: ✅ about 4670 tokens from 14011 bytes on 2026-12-03.
 
 ---
 
 #### T2: A doc read in one go
 
-The agent re-reads a whole doc before any edit, so one read must return all of it.
+The agent reads a whole doc again before it writes or restructures it, so one read must return all of it.
 
 **Want**: docs a person can read.
 
@@ -216,4 +216,4 @@ The agent re-reads a whole doc before any edit, so one read must return all of i
 
 **How**: a doc under 25000 bytes passes, since it never has more tokens than bytes. A larger doc passes when one Claude Code read with no offset returns all of it.
 
-**Status**: ✅ 2026-11-17, with CHANGELOG.md the largest at 38062 bytes and one read with no offset returning all of it.
+**Status**: ✅ 2026-12-03, with CHANGELOG.md the largest at 38751 bytes in 793 lines, about 12900 tokens by the estimate of [T1: A short skill](#t1-a-short-skill). The read with no offset was last run on 2026-11-17 at 38062 bytes.

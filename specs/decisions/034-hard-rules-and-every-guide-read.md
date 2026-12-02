@@ -43,3 +43,5 @@ How to do the work stays with the model. A step no longer reads only its own gui
 ## Consequences
 
 Every start reads about 1,500 lines. The guides grow a few `[NO]` lines each. The split rules use "more than one case" and "more than one feature group", which the user may still tune.
+
+Since [066: A doc is read as far as the change needs](066-a-doc-is-read-as-far-as-the-change-needs.md) the skill and every guide are read before the agent writes or restructures a doc, and not for a small edit or after a compaction alone.

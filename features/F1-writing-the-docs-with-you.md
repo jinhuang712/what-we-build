@@ -126,7 +126,7 @@ The agent proposes the docs and you decide which ones come, in 3 parts:
 
 `AGENTS.md` holds the rules that every new window reads before it works. The agent writes them all at the start, and you reject any you do not want. It has 5 parts:
 
-- **Its first rule**: Read everything again after a compaction.
+- **Its first rule**: What to read again after a compaction: `AGENTS.md` and the docs the task needs.
 - **What it holds**: A read order · a layout · the legend of the 5 tags · a tree of the doc to read before each kind of change · the work rules of [F2.1: Keep the context while you work](F2-keeping-the-context.md#f21-keep-the-context-while-you-work).
 - **The way you work**: How you and the agent work goes in a section of its own once you state it.
 - **A rule you reject**: It leaves `AGENTS.md`, and the exception goes in its place until you take it back.

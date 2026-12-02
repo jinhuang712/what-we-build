@@ -19,3 +19,5 @@ The main window reads each doc it works on in full and writes it with the user. 
 ## Consequences
 
 A large rewrite is slower, since one window reads every doc. A global rule that sends deep reading to subagents now conflicts with the skill, so the user may narrow it to code.
+
+Since [066: A doc is read as far as the change needs](066-a-doc-is-read-as-far-as-the-change-needs.md) the main window reads a doc in full before it writes or restructures it, and reads the outline and the section it changes before a small edit.

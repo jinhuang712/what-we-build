@@ -72,7 +72,7 @@ Four docs are recommended from the start, so a piece of work, a question, a chan
 
 ## F3.3: A guide per doc
 
-Each kind of doc has a guide. The agent reads SKILL.md and every guide in full itself before it touches a doc and again after each compaction. When it says the skill asks for something, it quotes the line. It holds to 3 points:
+Each kind of doc has a guide. The agent reads SKILL.md and every guide in full itself before it writes or restructures a doc. A small edit such as a mark reads the doc's outline and the section it changes. When it says the skill asks for something, it quotes the line. It holds to 3 points:
 
 - **Something the guide rules out**: The agent names the doc that holds it.
 - **A rule you reject**: The agent writes the exception in `AGENTS.md` until you take it back.

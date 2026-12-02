@@ -4,7 +4,7 @@ What goes in is a project folder and a conversation with the user. What comes ou
 
 what-we-build is designed around 4 guidelines:
 
-1. **A short core with detail beside it**: [SKILL.md](skills/what-we-build/SKILL.md) holds only what the agent always needs, and the agent reads every guide with it.
+1. **A short core with detail beside it**: [SKILL.md](skills/what-we-build/SKILL.md) holds only what the agent always needs, and the agent reads every guide with it before it writes a doc.
 2. **The docs are the state**: with git beside them, they hold where the work stopped.
 3. **Examples the reader knows**: an example comes from this repo or from the stable ideas of a well-known tool.
 4. **Hard rules for the doc, the method left to the model**: a guide fixes what a doc must and must not be and leaves how to work to the model.
@@ -13,7 +13,7 @@ what-we-build is designed around 4 guidelines:
 
 ## 1. A short core with detail beside it
 
-The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in full each time the skill starts and after each compaction. A guide left for a step to point to was never read in the runs before 2026-11-04. [SKILL.md](skills/what-we-build/SKILL.md) still holds only what the agent always needs and stays within a size limit, so the detail sits in the guides. The cost is the whole skill read at every start, about 81000 bytes on 2026-11-17.
+The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in full each time the skill starts and before it writes or restructures a doc. A guide left for a step to point to was never read in the runs before 2026-11-04. A small edit, such as a mark or one item, reads the doc's outline and the section it changes instead, since a code change touches a doc too and paid for the whole skill each time. [SKILL.md](skills/what-we-build/SKILL.md) still holds only what the agent always needs and stays within a size limit, so the detail sits in the guides. The cost is the whole skill read at every start, about 81000 bytes on 2026-11-17.
 
 **Ask**: is this needed for every doc, or only for one?
 
@@ -22,6 +22,7 @@ The agent reads [SKILL.md](skills/what-we-build/SKILL.md) and every guide in ful
   - [001: One skill holds every start](specs/decisions/001-one-skill-for-every-start.md)
   - [005: One guide file per kind of doc](specs/decisions/005-one-guide-per-kind-of-doc.md)
   - [034: The rules for a doc are hard and every guide is read at the start](specs/decisions/034-hard-rules-and-every-guide-read.md)
+  - [066: A doc is read as far as the change needs](specs/decisions/066-a-doc-is-read-as-far-as-the-change-needs.md)
 - **How it works**:
   - [The core](specs/ARCHITECTURE.md#the-core)
   - [The guides](specs/ARCHITECTURE.md#the-guides)

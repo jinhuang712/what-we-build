@@ -43,6 +43,6 @@ It holds what the agent always needs: what a start does, the doc set and the rul
 
 ## The guides
 
-There is one guide per kind of doc. The agent reads every guide when the skill starts and after each compaction.
+There is one guide per kind of doc. The agent reads every guide when the skill starts and before it writes or restructures a doc.
 
 - **Lives in**: [skills/what-we-build/references/](../skills/what-we-build/references/)

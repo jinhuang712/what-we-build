@@ -22,7 +22,7 @@ A condition of three lines or more in one list is a tree. A reader follows every
 
 ## Read order
 
-Read these 8 docs in full when the window is new or was compacted:
+When the window is new or was compacted, read the ones the task needs, in full and in this order, 8 docs:
 
 1. [SKILL.md](skills/what-we-build/SKILL.md) and every guide in [references/](skills/what-we-build/references/): the rules every doc follows.
 2. [PHILOSOPHY.md](PHILOSOPHY.md): the thought every change agrees with.
@@ -49,12 +49,14 @@ The layout has 5 facts:
 
 ## While you work
 
-5 rules:
+7 rules:
 
 - [MUST] follow these rules strictly unless the user rejects one.
-- [MUST] read each doc you work on in the main window, in full.
+- [MUST] read a doc in the main window, in full, before you write or restructure it.
+- [MUST] read a doc's outline and the section you change before a small edit such as a mark or one item.
+- [MUST] update ROADMAP in the same change whenever work is agreed, starts or lands.
 - [NEVER] hand a doc to a subagent to read or write.
-- [NEVER] use a script or a search in place of reading a doc in full.
+- [NEVER] use a script or a search in place of reading what you change.
 - [NEVER] check the goals for a small change.
 
 Work meets 14 cases. Follow every branch that applies, since several can hold at once:
@@ -103,7 +105,7 @@ Read only the docs the work needs.
 ```
 What do you read?
 ├── Your window is new or was compacted
-│   └── read again as the rule at the top says, then every doc in the read order
+│   └── read the docs of the read order the task needs
 ├── You need to know where things stand
 │   └── scan ROADMAP · ISSUES · TODO · GOALS
 ├── You are about to change something

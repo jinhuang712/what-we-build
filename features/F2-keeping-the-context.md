@@ -14,19 +14,21 @@ Once the docs are written, they stay true while the work goes on in later window
 
 ## F2.1: Keep the context while you work
 
-In every window the agent works from the docs and writes back into them at once. The skill starts only when you type `/what-we-build`, so these rules live in the project's `AGENTS.md` and the agent reads them whenever its window is new. It meets 21 cases. It follows every branch that applies, since several can hold at once:
+In every window the agent works from the docs and writes back into them at once. The skill starts only when you type `/what-we-build`, so these rules live in the project's `AGENTS.md` and the agent reads them whenever its window is new. It meets 23 cases. It follows every branch that applies, since several can hold at once:
 
 ```
 What does the agent meet?
 ├── Its window is new or was compacted
-│   └── it reads SKILL.md and every guide in full if the skill is installed, then each doc in the read order
+│   └── it reads AGENTS.md, then the docs of the read order the task needs
 ├── It needs to know where things stand
 │   └── it scans these: `ROADMAP.md` · `ISSUES.md` · `TODO.md` · `GOALS.md`
 ├── It works on a doc
 │   ├── It is about to change something
 │   │   └── it reads the doc that owns it first
-│   ├── It reads the doc
-│   │   └── it reads it in full, never through a script or a search
+│   ├── It writes or restructures the doc
+│   │   └── it first reads SKILL.md and every guide if the skill is installed, and the doc in full
+│   ├── It makes a small edit, such as a mark or one item
+│   │   └── it reads the doc's outline and the section it changes, never only what a search found
 │   ├── It reads and writes the doc
 │   │   └── it does so itself and never hands the doc to a subagent
 │   └── The work needs the code
@@ -44,6 +46,8 @@ What does the agent meet?
 │   │   └── it searches the docs for what that now contradicts
 │   ├── It touches something
 │   │   └── it checks what it touched against the rules
+│   ├── Work is agreed, starts or lands
+│   │   └── it updates `ROADMAP.md` in the same change
 │   ├── Work that adds no capability is agreed
 │   │   └── it writes the issue in `ISSUES.md` and puts it in a checkpoint at once
 │   ├── A question stays open
@@ -72,6 +76,7 @@ What does the agent meet?
   - [030: The main window reads and writes the docs](../specs/decisions/030-the-main-window-reads-and-writes-the-docs.md)
   - [052: A contradiction goes to the user](../specs/decisions/052-a-contradiction-goes-to-the-user.md)
   - [062: Agreed work that adds no capability lives in ISSUES.md](../specs/decisions/062-agreed-work-that-adds-no-capability-lives-in-issues-md.md)
+  - [066: A doc is read as far as the change needs](../specs/decisions/066-a-doc-is-read-as-far-as-the-change-needs.md)
 
 **Stories** (3):
 
